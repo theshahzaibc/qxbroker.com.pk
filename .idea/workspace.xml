@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2291dbd4-9ee0-4bc1-a595-372c0e90f170" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data.py" beforeDir="false" afterPath="$PROJECT_DIR$/data.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/i18n/ar.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/ar.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/i18n/de.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/de.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/i18n/en.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/en.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/i18n/es.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/es.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/i18n/fa.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/fa.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/i18n/fr.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/fr.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/i18n/hi.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/hi.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/i18n/ur.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/ur.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/about.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/ar1.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/ar1.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/ar15.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/ar15.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/article.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/article.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/blog.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/blog.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/faqs.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/faqs.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/market.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/market.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/promo.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/promo.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/promo2.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/promo2.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/quotex-demo.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/quotex-demo.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/quotex-login.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/quotex-login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/quotex-trading.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/quotex-trading.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/qxbrokercom.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/qxbrokercom.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/sitemap.xml" beforeDir="false" afterPath="$PROJECT_DIR$/templates/sitemap.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/translator.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/translator.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;theshahzaibc&quot;
+  }
+}</component>
+  <component name="GitToolBoxStore">
+    <option name="recentBranches">
+      <RecentBranches>
+        <option name="branchesForRepo">
+          <list>
+            <RecentBranchesForRepo>
+              <option name="branches">
+                <list>
+                  <RecentBranch>
+                    <option name="branchName" value="main" />
+                    <option name="lastUsedInstant" value="1761110339" />
+                  </RecentBranch>
+                  <RecentBranch>
+                    <option name="branchName" value="a" />
+                    <option name="lastUsedInstant" value="1761110324" />
+                  </RecentBranch>
+                </list>
+              </option>
+              <option name="repositoryRootUrl" value="file://$PROJECT_DIR$" />
+            </RecentBranchesForRepo>
+          </list>
+        </option>
+      </RecentBranches>
+    </option>
+  </component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="ce772acd-6149-480e-861b-6b2b8bf4fe6c" />
+  </component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:theshahzaibc/qxbroker.git&quot;,
+    &quot;accountId&quot;: &quot;ce772acd-6149-480e-861b-6b2b8bf4fe6c&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="34LH21aD6xitDfvDbDLFgCK8eBa" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Python.app.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/apple/PycharmProjects/QuotexBroker/static/site/img&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/static/site/img" />
+      <recent name="$PROJECT_DIR$/static/site/img/icons" />
+      <recent name="$PROJECT_DIR$/static/site/img/blog/ar18" />
+      <recent name="$PROJECT_DIR$/templates" />
+      <recent name="$PROJECT_DIR$/static/site/img/blog/ar17" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/static/site/img/blog" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-5b207ade9991-746f403e7f0c-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-241.17890.14" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="SvnConfiguration">
+    <configuration>$USER_HOME$/.subversion</configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2291dbd4-9ee0-4bc1-a595-372c0e90f170" name="Changes" comment="" />
+      <created>1760985721904</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1760985721904</updated>
+    </task>
+    <task id="LOCAL-00001" summary="working directory changed">
+      <option name="closed" value="true" />
+      <created>1761156488624</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1761156488624</updated>
+    </task>
+    <task id="LOCAL-00002" summary="ARTICLE 3">
+      <option name="closed" value="true" />
+      <created>1762637713767</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1762637713767</updated>
+    </task>
+    <task id="LOCAL-00003" summary="ARTICLE 4">
+      <option name="closed" value="true" />
+      <created>1763409678318</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1763409678318</updated>
+    </task>
+    <task id="LOCAL-00004" summary="FIX sitemap.xml">
+      <option name="closed" value="true" />
+      <created>1763476018244</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1763476018244</updated>
+    </task>
+    <task id="LOCAL-00005" summary="ARTICLE 5">
+      <option name="closed" value="true" />
+      <created>1763575971079</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1763575971079</updated>
+    </task>
+    <task id="LOCAL-00006" summary="ARTICLE 6">
+      <option name="closed" value="true" />
+      <created>1763979902495</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1763979902495</updated>
+    </task>
+    <task id="LOCAL-00007" summary="sitemap.xml">
+      <option name="closed" value="true" />
+      <created>1763980108178</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1763980108178</updated>
+    </task>
+    <task id="LOCAL-00008" summary="ARTICLE 7">
+      <option name="closed" value="true" />
+      <created>1764240253131</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1764240253131</updated>
+    </task>
+    <task id="LOCAL-00009" summary="ARTICLE 8">
+      <option name="closed" value="true" />
+      <created>1764269705966</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1764269705966</updated>
+    </task>
+    <task id="LOCAL-00010" summary="ARTICLE 9">
+      <option name="closed" value="true" />
+      <created>1764619482366</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1764619482366</updated>
+    </task>
+    <task id="LOCAL-00011" summary="ARTICLE 10">
+      <option name="closed" value="true" />
+      <created>1764621098766</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1764621098766</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Keywords rank">
+      <option name="closed" value="true" />
+      <created>1764704498713</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1764704498713</updated>
+    </task>
+    <task id="LOCAL-00013" summary="ARTICLE 11">
+      <option name="closed" value="true" />
+      <created>1764859065750</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1764859065750</updated>
+    </task>
+    <task id="LOCAL-00014" summary="ARTICLE 12">
+      <option name="closed" value="true" />
+      <created>1764882553748</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1764882553748</updated>
+    </task>
+    <task id="LOCAL-00015" summary="Header">
+      <option name="closed" value="true" />
+      <created>1764883108950</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1764883108950</updated>
+    </task>
+    <task id="LOCAL-00016" summary="ARTICLE 13">
+      <option name="closed" value="true" />
+      <created>1764917507995</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1764917507995</updated>
+    </task>
+    <task id="LOCAL-00017" summary="PROMO CODES">
+      <option name="closed" value="true" />
+      <created>1764946816229</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1764946816229</updated>
+    </task>
+    <task id="LOCAL-00018" summary="sitemap fix">
+      <option name="closed" value="true" />
+      <created>1764957401822</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1764957401822</updated>
+    </task>
+    <task id="LOCAL-00019" summary="ARTICLE 14">
+      <option name="closed" value="true" />
+      <created>1764959624521</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1764959624521</updated>
+    </task>
+    <task id="LOCAL-00020" summary="ARTICLE 15">
+      <option name="closed" value="true" />
+      <created>1765203900315</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1765203900315</updated>
+    </task>
+    <task id="LOCAL-00021" summary="ARTICLE 16">
+      <option name="closed" value="true" />
+      <created>1765394599989</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1765394599989</updated>
+    </task>
+    <task id="LOCAL-00022" summary="ARTICLE 16">
+      <option name="closed" value="true" />
+      <created>1765394646218</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1765394646218</updated>
+    </task>
+    <task id="LOCAL-00023" summary="SEO">
+      <option name="closed" value="true" />
+      <created>1765451864597</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1765451864597</updated>
+    </task>
+    <task id="LOCAL-00024" summary="LOGIN">
+      <option name="closed" value="true" />
+      <created>1765716827018</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1765716827018</updated>
+    </task>
+    <task id="LOCAL-00025" summary="AR17">
+      <option name="closed" value="true" />
+      <created>1765718879140</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1765718879140</updated>
+    </task>
+    <task id="LOCAL-00026" summary="GOOGLE TAG">
+      <option name="closed" value="true" />
+      <created>1766089840198</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1766089840198</updated>
+    </task>
+    <task id="LOCAL-00027" summary="BONUS">
+      <option name="closed" value="true" />
+      <created>1766265059155</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1766265059155</updated>
+    </task>
+    <task id="LOCAL-00028" summary="BONUS">
+      <option name="closed" value="true" />
+      <created>1766265514178</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1766265514178</updated>
+    </task>
+    <task id="LOCAL-00029" summary="BONUS CODES">
+      <option name="closed" value="true" />
+      <created>1766430710648</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1766430710648</updated>
+    </task>
+    <task id="LOCAL-00030" summary="REF LOGIC">
+      <option name="closed" value="true" />
+      <created>1766500780227</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1766500780227</updated>
+    </task>
+    <task id="LOCAL-00031" summary="FIX MOBILE IMAGES">
+      <option name="closed" value="true" />
+      <created>1766519083369</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1766519083369</updated>
+    </task>
+    <task id="LOCAL-00032" summary="SOURCE ENV">
+      <option name="closed" value="true" />
+      <created>1766581968818</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1766581968818</updated>
+    </task>
+    <task id="LOCAL-00033" summary="REF POP">
+      <option name="closed" value="true" />
+      <created>1766583797452</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1766583797452</updated>
+    </task>
+    <task id="LOCAL-00034" summary="SR ENV 1">
+      <option name="closed" value="true" />
+      <created>1766602850745</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1766602850745</updated>
+    </task>
+    <task id="LOCAL-00035" summary="RENDER ENV FIXED WITH API">
+      <option name="closed" value="true" />
+      <created>1766605877521</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1766605877521</updated>
+    </task>
+    <task id="LOCAL-00036" summary="CSS path fix">
+      <option name="closed" value="true" />
+      <created>1766606379617</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1766606379618</updated>
+    </task>
+    <task id="LOCAL-00037" summary="images fix">
+      <option name="closed" value="true" />
+      <created>1766607903697</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1766607903697</updated>
+    </task>
+    <task id="LOCAL-00038" summary="api">
+      <option name="closed" value="true" />
+      <created>1766609700628</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1766609700628</updated>
+    </task>
+    <task id="LOCAL-00039" summary="api key">
+      <option name="closed" value="true" />
+      <created>1766610216806</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1766610216806</updated>
+    </task>
+    <option name="localTasksCounter" value="40" />
+    <servers />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName=".env" />
+    <option featureType="com.intellij.fileTypeFactory" implementationName="sitemap.xml" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="RECENT_FILTERS">
+      <map>
+        <entry key="Branch">
+          <value>
+            <list>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="HEAD" />
+                </option>
+              </RecentGroup>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="master" />
+                </option>
+              </RecentGroup>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="HEAD" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="ARTICLE 11" />
+    <MESSAGE value="ARTICLE 12" />
+    <MESSAGE value="Header" />
+    <MESSAGE value="ARTICLE 13" />
+    <MESSAGE value="PROMO CODES" />
+    <MESSAGE value="sitemap fix" />
+    <MESSAGE value="ARTICLE 14" />
+    <MESSAGE value="ARTICLE 15" />
+    <MESSAGE value="ARTICLE 16" />
+    <MESSAGE value="SEO" />
+    <MESSAGE value="LOGIN" />
+    <MESSAGE value="AR17" />
+    <MESSAGE value="GOOGLE TAG" />
+    <MESSAGE value="BONUS" />
+    <MESSAGE value="BONUS CODES" />
+    <MESSAGE value="REF LOGIC" />
+    <MESSAGE value="FIX MOBILE IMAGES" />
+    <MESSAGE value="SOURCE ENV" />
+    <MESSAGE value="REF POP" />
+    <MESSAGE value="SR ENV 1" />
+    <MESSAGE value="RENDER ENV FIXED WITH API" />
+    <MESSAGE value="CSS path fix" />
+    <MESSAGE value="images fix" />
+    <MESSAGE value="api" />
+    <MESSAGE value="api key" />
+    <option name="LAST_COMMIT_MESSAGE" value="api key" />
+  </component>
+</project>

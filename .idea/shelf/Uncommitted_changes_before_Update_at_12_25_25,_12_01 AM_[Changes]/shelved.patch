@@ -1,0 +1,17 @@
+Index: .env
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>REF_URL = \"https://broker-qx.pro/sign-up/?lid=1608650\"\nCUSTOM_DOMAIN = \"www.quotexbroker.pk\"\nPORT = \"8000\"
+===================================================================
+diff --git a/.env b/.env
+--- a/.env	
++++ b/.env	
+@@ -1,3 +1,5 @@
+-REF_URL = "https://broker-qx.pro/sign-up/?lid=1608650"
++REF_URL = "https://market-qx.trade/?lid=1677727"
+ CUSTOM_DOMAIN = "www.quotexbroker.pk"
+-PORT = "8000"
+\ No newline at end of file
++PORT = "8000"
++WEB_URL = "http://0.0.0.0:8000"
++SOURCE='{"fb": 2, "pr": 2, "tk": 11}'

@@ -1,0 +1,1676 @@
+{
+  "index": {
+    "lang": "fr",
+    "header": {
+      "header_links": [
+        {
+          "href": "https://t.me/QuotexProfitKingVIPSignals",
+          "text": "SIGNALS VIP QUOTEX"
+        },
+        {
+          "href": "/go/quotex/demo",
+          "text": "Compte démo"
+        },
+        {
+          "href": "/about-quotex-pakistan/",
+          "text": "À propos de nous"
+        },
+        {
+          "href": "/faqs/",
+          "text": "FAQ"
+        },
+        {
+          "href": "/blog/",
+          "text": "Blogue"
+        }
+      ],
+      "buttons": [
+        {
+          "href": "/go/quotex/login/",
+          "text": "Connexion",
+          "class": "header__button-log-in"
+        },
+        {
+          "href": "/go/quotex/signup/",
+          "text": "S'inscrire",
+          "class": "header__button"
+        }
+      ]
+    },
+    "title": "Quotex Pakistan - Site officiel de QxBroker Pakistan",
+    "description": "Site officiel de Quotex Pakistan pour la plateforme de trading d'investissement intelligent. Inscrivez-vous et obtenez un compte démo de 10 000 USD pour vous entraîner. Rejoignez dès maintenant la plateforme de trading Quotex Pakistan !",
+    "main_platform_title": "Plateforme innovante pour des investissements intelligents",
+    "main_platform_subtitle": "Inscrivez-vous et obtenez 10 000 USD sur votre compte démo pour apprendre à trader.",
+    "main_platform_button": "Créer un compte gratuit",
+    "main_platform_help": "Le dépôt minimum pour commencer le trading réel est de 10 USD",
+    "main_features_title": "Fonctionnalités de la plateforme",
+    "main_features_subtitle": "Nous améliorons régulièrement notre plateforme pour rendre votre trading confortable et sûr.",
+    "main_features_items": [
+      {
+        "title": "Interface conviviale",
+        "description": "Vous avez accès à tous les instruments de trading dont vous avez besoin, et leur rapidité est impressionnante.",
+        "icon": "icon__features-user-friendly-interface",
+        "link_text": "S'inscrire"
+      },
+      {
+        "title": "Signaux intégrés",
+        "description": "Des signaux avec un taux de précision de 87 % vous aideront à construire une stratégie rentable.",
+        "icon": "icon__features-integrated-signals",
+        "link_text": "Essayer"
+      },
+      {
+        "title": "Indicateurs de trading",
+        "description": "Nous avons rassemblé les indicateurs de trading les plus utiles pour vous. Testez-les sur un compte démo pour voir lesquels conviennent le mieux à votre style de trading.",
+        "icon": "icon__features-trading-indicators",
+        "link_text": "Explorer"
+      },
+      {
+        "title": "Support 24/7",
+        "description": "Notre personnel de support hautement qualifié est prêt à vous aider à tout moment.",
+        "icon": "icon__features-support",
+        "link_text": "Soumettre une demande"
+      },
+      {
+        "title": "Programmes de bonus",
+        "description": "Participez à des tournois et à des cadeaux pour obtenir des bonus.",
+        "icon": "icon__features-bonus-programs",
+        "link_text": "Obtenir un bonus"
+      },
+      {
+        "title": "Dépôts et retraits",
+        "description": "Différentes options de dépôt et retrait rapide des fonds. Le dépôt minimum est de seulement 10 USD.",
+        "icon": "icon__features-deposits-withdrawals",
+        "link_text": "Commencer à trader"
+      }
+    ],
+    "demo_main": {
+      "text_items": [
+        "Tradez en démo – aucune inscription requise !",
+        "Ou inscrivez-vous pour accéder à des fonctionnalités supplémentaires."
+      ],
+      "links": [
+        "Essayer la démo",
+        "Créer un compte"
+      ]
+    },
+    "main_capital": {
+      "title": "Faites croître votre capital en faisant les bonnes prévisions de trading",
+      "subtitle": "Le prix va-t-il monter ou descendre ? Prédisez le mouvement d'un actif et placez une transaction.",
+      "link_text": "Essayer gratuitement",
+      "text": "Entraînez-vous sur un compte démo sans inscription."
+    },
+    "main_capital_items": [
+      {
+        "text": "1. Sélectionnez un actif",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"25\" viewBox=\"0 0 24 25\" fill=\"none\"><path d=\"M2 2.5L5 11.5L7 7.5L11 5.5L2 2.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M16 13.5V19.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M13 16.5H19\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M16 23.5C19.866 23.5 23 20.366 23 16.5C23 12.634 19.866 9.5 16 9.5C12.134 9.5 9 12.634 9 16.5C9 20.366 12.134 23.5 16 23.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/></svg>"
+      },
+      {
+        "text": "2. Surveillez le graphique",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"22\" height=\"23\" viewBox=\"0 0 22 23\" fill=\"none\"><path d=\"M1 11.5H6L9 6.5L13 16.5L16 11.5H21\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M19 1.5H3C1.89543 1.5 1 2.39543 1 3.5V19.5C1 20.6046 1.89543 21.5 3 21.5H19C20.1046 21.5 21 20.6046 21 19.5V3.5C21 2.39543 20.1046 1.5 19 1.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/></svg>"
+      },
+      {
+        "text": "3. Passez une transaction",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"23\" viewBox=\"0 0 24 23\" fill=\"none\"><path d=\"M14 6.49993L11.828 8.67193C11.0779 9.42181 10.0607 9.84307 9 9.84307C7.93934 9.84307 6.92211 9.42181 6.172 8.67193L6 8.49993L10.929 3.57093C12.2552 2.24507 14.0537 1.50024 15.929 1.50024C17.8043 1.50024 19.6028 2.24507 20.929 3.57093C22.0427 4.68473 22.7528 6.13836 22.9468 7.70145C23.1408 9.26453 22.8076 10.8477 22 12.1999\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M15.266 9.766L18.879 13.379C19.4414 13.9416 19.7573 14.7045 19.7573 15.5C19.7573 16.2955 19.4414 17.0584 18.879 17.621L17.243 19.257C16.6858 19.8143 16.0243 20.2563 15.2963 20.5579C14.5683 20.8595 13.788 21.0147 13 21.0147C12.212 21.0147 11.4317 20.8595 10.7037 20.5579C9.97563 20.2563 9.31415 19.8143 8.75699 19.257L3.07099 13.571C1.74513 12.2448 1.00031 10.4463 1.00031 8.571C1.00031 6.69571 1.74513 4.8972 3.07099 3.571C4.37823 2.26011 6.14876 1.51619 7.99999 1.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M18.391 18.109L14.5 14.219\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M15.5129 20.465L11.8829 16.835\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/></svg>"
+      },
+      {
+        "text": "4. Obtenez le résultat",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"25\" viewBox=\"0 0 24 25\" fill=\"none\"><path d=\"M7 13.5H1V1.5H19V9.671\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M11 12.5V16.5C11 18.157 13.686 19.5 17 19.5C20.314 19.5 23 18.157 23 16.5V12.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M11 16.5V20.5C11 22.157 13.686 23.5 17 23.5C20.314 23.5 23 22.157 23 20.5V16.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M17 15.5C20.3137 15.5 23 14.1569 23 12.5C23 10.8431 20.3137 9.5 17 9.5C13.6863 9.5 11 10.8431 11 12.5C11 14.1569 13.6863 15.5 17 15.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M10 8.5C10.5523 8.5 11 8.05228 11 7.5C11 6.94772 10.5523 6.5 10 6.5C9.44772 6.5 9 6.94772 9 7.5C9 8.05228 9.44772 8.5 10 8.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M10 8.5C10.5523 8.5 11 8.05228 11 7.5C11 6.94772 10.5523 6.5 10 6.5C9.44772 6.5 9 6.94772 9 7.5C9 8.05228 9.44772 8.5 10 8.5Z\" fill=\"white\"/></svg>"
+      }
+    ],
+    "reviews": {
+      "title": "Ce que disent nos clients",
+      "subtitle": "Nous avons demandé à nos clients de noter Quotex sur une échelle de cinq points.",
+      "button_text": "Voir tous les avis",
+      "lists": [
+        {
+          "name": "Gabriel",
+          "date": "30 janvier 2023",
+          "label": "Gagné",
+          "text": "Je suis très satisfait de tout jusqu'à présent ; aucune erreur n'a été trouvée. Je tiens également à dire que le représentant du service est très poli et compétent.",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Julien",
+          "date": "22 juillet 2021",
+          "label": "Gagné",
+          "text": "Tout est pratique, il y a toutes sortes de bonus à compléter, et de nombreuses devises sont disponibles. Jusqu'à présent, Quotex est le meilleur courtier pour moi !",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Olivier",
+          "date": "18 avril 2021",
+          "label": "Gagné",
+          "text": "Cela ne plante pas, fonctionne très bien, pas de bonnes cartes pendant le DUT, toujours satisfait des bonus. Je le recommande de tout cœur. Je l'utilise en 2021.",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Luc",
+          "date": "5 novembre 2020",
+          "label": "Gagné",
+          "text": "La plateforme de trading est également pratique, les retraits et dépôts sont rapides, je trade moi-même depuis 3 ans, je suis généralement satisfait, je recommande !",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Matthieu",
+          "date": "12 août 2020",
+          "label": "Gagné",
+          "text": "Une application merveilleuse où vous pouvez gagner de l'argent facilement et simplement ! Si vous ne vous êtes pas encore inscrit, inscrivez-vous maintenant et vous gagnerez bientôt de l'argent !",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Antoine",
+          "date": "15 mars 2020",
+          "label": "Gagné",
+          "text": "Excellent courtier, beaucoup d'outils pour le trading, interface très conviviale et graphiques clairs, je les recommande vivement, mes chers.",
+          "button_text": "Lire la suite"
+        }
+      ]
+    },
+    "main_appendix": {
+      "title": "L'application mobile toujours à portée de main",
+      "subtitle": "Téléchargez notre application de trading conviviale sur votre mobile et commencez à trader."
+    },
+    "questions": {
+      "title": "Questions fréquemment posées",
+      "subtitle": "Consultez ici les questions les plus courantes des nouveaux traders.",
+      "queries": [
+        {
+          "q": "Comment apprendre à trader ?",
+          "a": "Inscrivez-vous et commencez à pratiquer sur un compte démo gratuit. C'est comme le trading réel, sauf que des fonds virtuels sont utilisés."
+        },
+        {
+          "q": "Combien de temps prend un retrait ?",
+          "a": "En général, un retrait peut prendre de 1 à 5 jours, à partir de la date de votre demande. Le temps réel dépendra du volume actuel des retraits traités simultanément. Nous faisons de notre mieux pour retirer vos fonds dès que possible."
+        },
+        {
+          "q": "Qu'est-ce qu'une plateforme de trading et à quoi sert-elle ?",
+          "a": "Une plateforme de trading est une solution logicielle qui vous permet d'effectuer des opérations de trading avec différents instruments financiers. Vous aurez également accès à des données essentielles telles que les cotations des actifs, les positions en temps réel, le pourcentage de revenus, etc."
+        },
+        {
+          "q": "Puis-je trader avec un téléphone ou un appareil mobile ?",
+          "a": "Oui, la plateforme est optimisée pour fonctionner sur presque tous les ordinateurs modernes ou appareils mobiles. Vous pouvez utiliser la version navigateur ou l'application Android."
+        },
+        {
+          "q": "Quel est le dépôt minimum ?",
+          "a": "Le principal avantage est que vous n'avez pas besoin d'investir de grosses sommes pour trader sur la plateforme. Vous pouvez commencer simplement avec un dépôt de 10 USD."
+        },
+        {
+          "q": "Y a-t-il des frais de dépôt ou de retrait ?",
+          "a": "Non, le courtier ne facture aucun frais de dépôt/retrait. Cependant, sachez que de tels frais peuvent être appliqués par des prestataires de paiement tiers que vous pourriez utiliser, et ils peuvent également appliquer leur propre taux de conversion."
+        }
+      ]
+    },
+    "question_2": {
+      "title": "Vous avez d'autres questions ?",
+      "text": "Consultez toutes les questions dans",
+      "links": [
+        "la section FAQ",
+        "ou",
+        "contactez-nous"
+      ]
+    },
+    "footer": {
+      "links": [
+        [
+          {
+            "href": "/faqs/",
+            "text": "FAQ"
+          },
+          {
+            "href": "/faqs/",
+            "text": "Questions générales"
+          },
+          {
+            "href": "/faqs/#financial",
+            "text": "Questions financières"
+          },
+          {
+            "href": "/faqs/#verification",
+            "text": "Vérification"
+          }
+        ],
+        [
+          {
+            "href": "/about-quotex-pakistan/",
+            "text": "À propos de nous"
+          },
+          {
+            "href": "/go/contact/",
+            "text": "Contacts"
+          }
+        ],
+        [
+          {
+            "href": "",
+            "text": "Plus"
+          },
+          {
+            "href": "/go/quotex/demo",
+            "text": "Compte démo"
+          }
+        ]
+      ],
+      "social": {
+        "title": "Téléchargez l'application",
+        "follow": "Suivez-nous sur les réseaux sociaux"
+      },
+      "nav": {
+        "title": "Régulations",
+        "text": [
+          "Politique de confidentialité",
+          "Politique de confidentialité",
+          "Contrat de service",
+          "Avertissement sur les risques",
+          "Règles des opérations de trading",
+          "Réglementations des opérations non commerciales",
+          "Politique de paiement"
+        ]
+      },
+      "texts": [
+        "ON SPOT LLC GROUP. Adresse : Main Street, P.O. Box 625, Charlestown, Saint-Kitts-et-Nevis.",
+        "Les services du site web ne sont pas disponibles dans certains pays, y compris les États-Unis, le Canada, Hong Kong, les pays de l'EEE, Israël, la Russie ainsi que pour les personnes de moins de 18 ans.",
+        "Avertissement sur les risques : Le trading Forex et les instruments financiers à effet de levier comportent un risque important et peuvent entraîner la perte de votre capital investi. Vous ne devez pas investir plus que ce que vous pouvez vous permettre de perdre et devez comprendre pleinement les risques encourus. Les produits à effet de levier peuvent ne pas convenir à tous les investisseurs. Le trading de produits non levier tels que les actions comporte également un risque, car la valeur d'une action peut chuter ou augmenter, ce qui pourrait signifier récupérer moins que votre investissement initial. Les performances passées ne garantissent pas les résultats futurs. Avant de trader, veuillez prendre en compte votre niveau d'expérience, vos objectifs d'investissement et demander un conseil financier indépendant si nécessaire. Il est de la responsabilité du client de vérifier s'il est autorisé à utiliser les services de la marque Quotex en fonction des exigences légales de son pays de résidence.",
+        "Copyright © 2025 Quotex. Tous droits réservés"
+      ]
+    }
+  },
+  "faqs": {
+    "title": "FAQ - Quotex | Site officiel QxBroker Pakistan",
+    "description": "Site officiel Quotex Pakistan pour la plateforme de trading d’investissement intelligent. Inscrivez-vous et obtenez un compte démo de 10 000 USD pour l’entraînement. Rejoignez dès maintenant la plateforme de trading Quotex Pakistan !",
+    "page_heading": "FAQ",
+    "page_description": "Vous trouverez ici les réponses aux questions les plus fréquemment posées par les traders.",
+    "question_sections": [
+      {
+        "title": "Questions générales",
+        "id": "",
+        "svg": "<svg width=\"24\" height=\"25\" viewBox=\"0 0 24 25\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n            <path d=\"M14.5 0.5H4.5C3.125 0.5 2.0125 1.58 2.0125 2.9L2 22.1C2 23.42 3.1125 24.5 4.4875 24.5H19.5C20.875 24.5 22 23.42 22 22.1V7.7L14.5 0.5ZM17 19.7H7V17.3H17V19.7ZM17 14.9H7V12.5H17V14.9ZM13.25 8.9V2.3L20.125 8.9H13.25Z\" fill=\"#2F80ED\"></path>\n        </svg>",
+        "queries": [
+          {
+            "q": "Que sont les options digitales ?",
+            "a": "<div bis_skin_checked=\"1\">Une option est un instrument financier dérivé basé sur un actif sous-jacent, tel qu’une action, une paire de devises, le pétrole, etc.</div><br>\n<div bis_skin_checked=\"1\">Une option digitale est une option non standard utilisée pour générer un profit sur les mouvements de prix de ces actifs pendant une période donnée.</div><br>\n<div bis_skin_checked=\"1\">Selon les conditions convenues, une option digitale génère soit un revenu fixe (la différence entre le revenu de la transaction et le prix de l’actif), soit une perte équivalente à la valeur investie.</div>\n<div bis_skin_checked=\"1\">Étant donné que l’option digitale est achetée à l’avance à un prix fixe, le montant du profit et de la perte potentielle est connu avant même l’ouverture de la transaction.</div><br>\n<div bis_skin_checked=\"1\">Une autre caractéristique importante est la durée limitée. Chaque option possède une échéance définie.</div>\n<div bis_skin_checked=\"1\">Quel que soit l’ampleur de la variation du prix de l’actif sous-jacent, en cas de gain, un paiement fixe est toujours effectué. Ainsi, votre risque est limité uniquement au montant investi.</div>"
+          },
+          {
+            "q": "Quelles sont les différentes catégories d’options digitales ?",
+            "a": "<div bis_skin_checked=\"1\">Lors de l’ouverture d’une transaction, vous devez choisir l’actif sous-jacent sur lequel l’option sera basée. Votre prévision s’appliquera à cet actif.</div>\n<div bis_skin_checked=\"1\">En pratique, acheter une option digitale revient à parier sur la direction du mouvement du prix de cet actif.</div>\n<div bis_skin_checked=\"1\">L’actif sous-jacent est l’élément dont le prix est pris en compte lors de la transaction. Les options digitales reposent généralement sur quatre catégories principales :</div>\n<div bis_skin_checked=\"1\">\n<ul>\n<li><span>les valeurs mobilières (actions de grandes entreprises internationales)</span></li>\n<li><span>les paires de devises (EUR / USD, GBP / USD, etc.)</span></li>\n<li><span>les matières premières et métaux précieux (pétrole, or, etc.)</span></li>\n<li><span>les indices (S&P 500, Dow, indice du dollar, etc.)</span></li>\n</ul>\n</div>\n<div bis_skin_checked=\"1\">Il n’existe pas d’actif universel. Le choix dépend de vos connaissances, de votre intuition et de l’analyse du marché.</div>"
+          },
+          {
+            "q": "Quel est le principe du trading d’options digitales ?",
+            "a": "<div bis_skin_checked=\"1\">Une option digitale est l’un des instruments financiers dérivés les plus simples.</div>\n<div bis_skin_checked=\"1\">Pour réaliser un profit, il n’est pas nécessaire de prévoir la valeur exacte que le prix atteindra.</div>\n<div bis_skin_checked=\"1\">Il suffit simplement de déterminer si le prix de l’actif va augmenter ou diminuer à l’échéance.</div>\n<div bis_skin_checked=\"1\">Peu importe l’ampleur du mouvement du prix, seule la direction compte.</div>\n<div bis_skin_checked=\"1\">Si votre prévision est correcte, vous recevez un revenu fixe.</div>"
+          },
+          {
+            "q": "Pourquoi le trading d’options digitales est-il appelé investissement à rendement fixe ?",
+            "a": "<div bis_skin_checked=\"1\">Les options digitales sont souvent appelées investissements à rendement fixe, car le montant du profit potentiel est connu à l’avance.</div>\n<div bis_skin_checked=\"1\">Lors de l’ouverture d’une transaction, vous voyez immédiatement le pourcentage de rendement que vous recevrez si votre prévision est correcte.</div>\n<div bis_skin_checked=\"1\">De même, le montant de la perte potentielle est également connu à l’avance et correspond au montant investi.</div>\n<div bis_skin_checked=\"1\">Cela permet aux traders de mieux gérer les risques et de planifier leur stratégie.</div>"
+          },
+          {
+            "q": "Puis-je trader des options digitales sur mobile ?",
+            "a": "<div bis_skin_checked=\"1\">Oui, la plateforme Quotex est entièrement optimisée pour les appareils mobiles.</div>\n<div bis_skin_checked=\"1\">Vous pouvez trader via le navigateur de votre smartphone ou utiliser l’application mobile officielle.</div>\n<div bis_skin_checked=\"1\">Toutes les fonctionnalités essentielles sont disponibles sur mobile, y compris l’analyse des graphiques et la gestion du compte.</div>"
+          },
+          {
+            "q": "Ai-je besoin d’une expérience préalable pour commencer le trading ?",
+            "a": "<div bis_skin_checked=\"1\">Non, aucune expérience préalable n’est requise pour commencer.</div>\n<div bis_skin_checked=\"1\">Quotex propose un compte démo gratuit avec un solde virtuel pour s’entraîner sans risque.</div>\n<div bis_skin_checked=\"1\">Les débutants peuvent ainsi apprendre le fonctionnement de la plateforme et tester différentes stratégies avant de trader avec de l’argent réel.</div>"
+          },
+          {
+            "q": "Qu’est-ce qu’un compte démo ?",
+            "a": "<div bis_skin_checked=\"1\">Un compte démo est un compte d’entraînement qui vous permet de trader avec de l’argent virtuel.</div>\n<div bis_skin_checked=\"1\">Il reflète les conditions réelles du marché, mais sans aucun risque financier.</div>\n<div bis_skin_checked=\"1\">Le compte démo est idéal pour apprendre, pratiquer et tester des stratégies de trading.</div>"
+          },
+          {
+            "q": "Puis-je utiliser plusieurs comptes sur Quotex ?",
+            "a": "<div bis_skin_checked=\"1\">Non, chaque utilisateur est autorisé à posséder un seul compte sur la plateforme Quotex.</div>\n<div bis_skin_checked=\"1\">La création de plusieurs comptes peut entraîner la suspension ou la suppression de tous les comptes associés.</div>"
+          },
+          {
+            "q": "Quelle est la durée minimale et maximale d’une transaction ?",
+            "a": "<div bis_skin_checked=\"1\">La durée d’une transaction sur Quotex peut varier de quelques secondes à plusieurs heures.</div>\n<div bis_skin_checked=\"1\">La durée minimale dépend de l’actif sélectionné et du type de graphique utilisé.</div>\n<div bis_skin_checked=\"1\">Les traders peuvent choisir librement l’échéance qui correspond à leur stratégie.</div>"
+          },
+          {
+            "q": "Quel est le montant minimum pour ouvrir une transaction ?",
+            "a": "<div bis_skin_checked=\"1\">Le montant minimum pour ouvrir une transaction sur Quotex est très accessible.</div>\n<div bis_skin_checked=\"1\">Cela permet aux débutants de commencer le trading avec un faible capital.</div>\n<div bis_skin_checked=\"1\">Le montant exact peut varier selon l’actif sélectionné.</div>"
+          },
+          {
+            "q": "Puis-je fermer une transaction avant son expiration ?",
+            "a": "<div bis_skin_checked=\"1\">Oui, Quotex permet de fermer certaines transactions avant leur échéance.</div>\n<div bis_skin_checked=\"1\">Cette fonctionnalité dépend de l’actif et des conditions du marché.</div>\n<div bis_skin_checked=\"1\">La clôture anticipée peut aider à réduire les pertes ou à sécuriser un profit partiel.</div>"
+          },
+          {
+            "q": "Le trading d’options digitales est-il risqué ?",
+            "a": "<div bis_skin_checked=\"1\">Comme tout instrument financier, le trading d’options digitales comporte des risques.</div>\n<div bis_skin_checked=\"1\">Cependant, le risque est limité au montant investi dans chaque transaction.</div>\n<div bis_skin_checked=\"1\">Une bonne gestion des risques et une stratégie disciplinée peuvent aider à minimiser les pertes.</div>"
+          }
+        ]
+      },
+      {
+        "title": "Questions financières",
+        "id": "",
+        "svg": "<svg width=\"24\" height=\"25\" viewBox=\"0 0 24 25\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n            <path d=\"M12 0.5C5.372 0.5 0 5.872 0 12.5C0 19.128 5.372 24.5 12 24.5C18.628 24.5 24 19.128 24 12.5C24 5.872 18.628 0.5 12 0.5ZM13 18.5H11V16.5H13V18.5ZM13 14.5H11C11 10.75 15 11 15 8.5C15 6.843 13.657 5.5 12 5.5C10.343 5.5 9 6.843 9 8.5H7C7 5.738 9.238 3.5 12 3.5C14.762 3.5 17 5.738 17 8.5C17 11.75 13 12 13 14.5Z\" fill=\"#2F80ED\"></path>\n        </svg>",
+        "queries": [
+          {
+            "q": "Quel est le dépôt minimum sur Quotex ?",
+            "a": "<div bis_skin_checked=\"1\">Le dépôt minimum sur Quotex est très faible, ce qui rend la plateforme accessible à tous.</div>\n<div bis_skin_checked=\"1\">Cela permet aux traders débutants de commencer avec un petit capital.</div>\n<div bis_skin_checked=\"1\">Le montant exact peut varier selon le mode de paiement utilisé.</div>"
+          },
+          {
+            "q": "Quels sont les modes de dépôt disponibles ?",
+            "a": "<div bis_skin_checked=\"1\">Quotex propose plusieurs méthodes de dépôt pratiques et sécurisées.</div>\n<div bis_skin_checked=\"1\">Les utilisateurs peuvent effectuer des dépôts via cartes bancaires, portefeuilles électroniques et cryptomonnaies.</div>\n<div bis_skin_checked=\"1\">La disponibilité des méthodes dépend de votre pays et de votre région.</div>"
+          },
+          {
+            "q": "Combien de temps prend le dépôt des fonds ?",
+            "a": "<div bis_skin_checked=\"1\">La plupart des dépôts sur Quotex sont traités instantanément.</div>\n<div bis_skin_checked=\"1\">Dans certains cas, le traitement peut prendre quelques minutes selon la méthode de paiement.</div>\n<div bis_skin_checked=\"1\">Une fois le dépôt confirmé, les fonds apparaissent immédiatement sur votre compte.</div>"
+          },
+          {
+            "q": "Quel est le montant minimum de retrait ?",
+            "a": "<div bis_skin_checked=\"1\">Le montant minimum de retrait sur Quotex est fixé à un seuil bas.</div>\n<div bis_skin_checked=\"1\">Cela permet aux utilisateurs de retirer leurs gains sans attendre un solde élevé.</div>\n<div bis_skin_checked=\"1\">Le montant exact dépend du mode de paiement choisi.</div>"
+          },
+          {
+            "q": "Combien de temps prend le traitement des retraits ?",
+            "a": "<div bis_skin_checked=\"1\">Les demandes de retrait sont généralement traitées dans un délai de un à cinq jours ouvrables.</div>\n<div bis_skin_checked=\"1\">Le délai dépend du mode de paiement et du niveau de vérification du compte.</div>\n<div bis_skin_checked=\"1\">Les cryptomonnaies sont souvent traitées plus rapidement.</div>"
+          },
+          {
+            "q": "Y a-t-il des frais pour les dépôts et retraits ?",
+            "a": "<div bis_skin_checked=\"1\">Quotex ne facture généralement pas de frais pour les dépôts ou les retraits.</div>\n<div bis_skin_checked=\"1\">Cependant, des frais peuvent être appliqués par votre banque ou votre fournisseur de paiement.</div>\n<div bis_skin_checked=\"1\">Il est recommandé de vérifier les conditions de votre prestataire avant d’effectuer une transaction.</div>"
+          },
+          {
+            "q": "Puis-je utiliser la même méthode pour le dépôt et le retrait ?",
+            "a": "<div bis_skin_checked=\"1\">Oui, il est recommandé d’utiliser la même méthode de paiement pour les dépôts et les retraits.</div>\n<div bis_skin_checked=\"1\">Cela permet de respecter les règles de sécurité et de prévention contre la fraude.</div>"
+          },
+          {
+            "q": "Pourquoi mon retrait est-il en attente ?",
+            "a": "<div bis_skin_checked=\"1\">Un retrait peut être en attente si votre compte n’est pas entièrement vérifié.</div>\n<div bis_skin_checked=\"1\">Des vérifications supplémentaires peuvent également être nécessaires pour des raisons de sécurité.</div>\n<div bis_skin_checked=\"1\">Une fois toutes les conditions remplies, le retrait est traité normalement.</div>"
+          },
+          {
+            "q": "Ai-je besoin de fournir des documents pour retirer de l’argent ?",
+            "a": "<div bis_skin_checked=\"1\">Généralement, aucun document supplémentaire n’est nécessaire pour effectuer un retrait.</div>\n<div bis_skin_checked=\"1\">Cependant, Quotex peut, à sa discrétion, demander de confirmer votre identité en fournissant certains documents.</div>\n<div bis_skin_checked=\"1\">Cette vérification permet de prévenir la fraude et les activités illégales.</div>"
+          },
+          {
+            "q": "Comment puis-je calculer le profit de mes transactions ?",
+            "a": "<div bis_skin_checked=\"1\">Le profit est calculé automatiquement par la plateforme Quotex.</div>\n<div bis_skin_checked=\"1\">Pour les options digitales, le montant du profit est fixe et calculé en pourcentage du montant investi.</div>\n<div bis_skin_checked=\"1\">Même si le prix de l’actif change légèrement, le profit reste le même si votre prédiction sur la direction est correcte.</div>"
+          }
+        ]
+      },
+      {
+        "title": "Inscription et Vérification",
+        "id": "verification",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"28\" height=\"28\" viewBox=\"0 0 28 28\" fill=\"none\">\n            <path d=\"M24 0.25H4C1.9325 0.25 0.25 1.9325 0.25 4V24C0.25 26.0675 1.9325 27.75 4 27.75H24C26.0675 27.75 27.75 26.0675 27.75 24V4C27.75 1.9325 26.0675 0.25 24 0.25ZM9 10.25C9 7.48875 11.2387 5.25 14 5.25C16.7612 5.25 19 7.48875 19 10.25V11.5C19 14.2613 16.7612 16.5 14 16.5C11.2387 16.5 9 14.2613 9 11.5V10.25ZM22.3988 25.25H5.60125C4.7875 25.25 4.19125 24.4862 4.38875 23.6963L4.87625 21.7487C5.10625 20.83 5.835 20.12 6.75875 19.915L10.875 19L11.0288 18.3838C11.94 18.7787 12.9438 19 14 19C15.0562 19 16.0588 18.7787 16.9713 18.3838L17.125 19L21.2412 19.915C22.1662 20.12 22.895 20.83 23.1237 21.7487L23.6112 23.6963C23.8087 24.485 23.2113 25.25 22.3988 25.25Z\" fill=\"#026FD3\"></path>\n        </svg>",
+        "queries": [
+          {
+            "q": "Quelles informations sont nécessaires pour s’inscrire sur le site de la société ?",
+            "a": "<div bis_skin_checked=\"1\">Pour trader sur les options digitales, vous devez d’abord créer un compte permettant d’effectuer des transactions.</div>\n<div bis_skin_checked=\"1\">Pour cela, il faut s’inscrire sur le site de la société.</div>\n<div bis_skin_checked=\"1\">Le processus d’inscription est simple et rapide.</div>\n<div bis_skin_checked=\"1\">Vous devrez remplir un formulaire en fournissant les informations suivantes :</div>\n<div bis_skin_checked=\"1\">\n  <ul>\n    <li><span>Nom (en anglais)</span></li>\n    <li><span>Adresse e-mail (courant ou professionnel)</span></li>\n    <li><span>Téléphone (avec indicatif, par exemple +44123 ...)</span></li>\n    <li><span>Mot de passe pour accéder au système (nous recommandons un mot de passe complexe avec lettres majuscules, minuscules et chiffres, à ne pas divulguer)</span></li>\n  </ul>\n</div>\n<div bis_skin_checked=\"1\">Après avoir rempli le formulaire, plusieurs options de financement du compte vous seront proposées.</div>"
+          },
+          {
+            "q": "Puis-je indiquer des données fictives lors de l’inscription ?",
+            "a": "<div bis_skin_checked=\"1\">Non. L’inscription doit être faite avec des informations exactes et complètes.</div>\n<div bis_skin_checked=\"1\">Si des vérifications sont nécessaires, la société peut demander des documents ou inviter le client à se présenter à ses bureaux.</div>\n<div bis_skin_checked=\"1\">Si les informations fournies ne correspondent pas aux documents, le compte peut être bloqué.</div>"
+          },
+          {
+            "q": "Comment savoir si je dois passer la vérification du compte ?",
+            "a": "<div bis_skin_checked=\"1\">Si une vérification est nécessaire, vous recevrez une notification par e-mail et/ou SMS.</div>\n<div bis_skin_checked=\"1\">La société utilise les coordonnées fournies lors de l’inscription, soyez donc attentif à leur exactitude.</div>"
+          },
+          {
+            "q": "Combien de temps dure la vérification ?",
+            "a": "<div bis_skin_checked=\"1\">La vérification prend généralement au maximum 5 jours ouvrables à compter de la réception des documents demandés.</div>"
+          },
+          {
+            "q": "Si j’ai fait une erreur lors de la saisie de mes données, comment la corriger ?",
+            "a": "<div bis_skin_checked=\"1\">Vous devez contacter le support technique sur le site de la société pour modifier votre profil.</div>"
+          },
+          {
+            "q": "Qu’est-ce que la vérification du compte ?",
+            "a": "<div bis_skin_checked=\"1\">La vérification consiste à confirmer vos données personnelles en fournissant des documents supplémentaires à la société.</div>\n<div bis_skin_checked=\"1\">La procédure est simple et la liste des documents minimisée.</div>\n<div bis_skin_checked=\"1\">Par exemple, la société peut demander :</div>\n<div bis_skin_checked=\"1\">\n  <ul>\n    <li><span>Copie couleur de la première page de votre passeport (page avec photo)</span></li>\n    <li><span>Selfie pour identification</span></li>\n    <li><span>Confirmation de votre adresse de résidence</span></li>\n  </ul>\n</div>\n<div bis_skin_checked=\"1\">La société peut demander tout document nécessaire si l’identité ne peut pas être pleinement vérifiée.</div>\n<div bis_skin_checked=\"1\">Après soumission, il faudra patienter un certain temps pour la vérification.</div>"
+          },
+          {
+            "q": "Comment savoir si la vérification est réussie ?",
+            "a": "<div bis_skin_checked=\"1\">Vous recevrez une notification par e-mail et/ou SMS confirmant la vérification de votre compte et la possibilité de trader sur la plateforme.</div>"
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "title": "À propos de nous - Quotex Pakistan | Site officiel de QxBroker Pakistan",
+    "description": "Découvrez ce qu'est la plateforme de trading Quotex Pakistan. Apprenez les principaux avantages du broker Qx et les principes de travail avec lui. Entrez !",
+    "page_heading": "À propos de nous",
+    "page_subheading": "QUOTEX — c'est une plateforme de trading de nouveau niveau.",
+    "page_text": [
+      "Notre équipe a lancé le projet en 2019, mais a déjà réussi à se faire connaître. Chacun de nos développeurs est un spécialiste de haut niveau avec de nombreuses années d'expérience. Certains ont consacré plus de 10 ans de leur vie à améliorer leurs compétences en développement, et l'expérience totale de l'équipe est de 200 ans. Cette expérience nous a permis de trouver les meilleurs mécanismes pour créer une plateforme moderne."
+    ],
+    "page_sec_head": "Nous voulons que chacun puisse réaliser ses désirs et opportunités.",
+    "page_sec_text": [
+      "Notre équipe n'a pas seulement créé un autre projet pour les traders. Avant tout, nous avons développé une plateforme pour le public le plus large possible. Pour les personnes qui veulent apprendre à utiliser des instruments financiers avancés et développer leurs compétences financières.",
+      "En parlant d'outils, QUOTEX fournit plus de 400 outils gratuits à chaque client afin que vous puissiez trader et gagner de l'argent à votre façon. Choisissez n'importe quel actif : cotations de devises, actions, indices majeurs, métaux, pétrole ou gaz, ainsi que la principale tendance des dernières années : les cryptomonnaies."
+    ],
+    "modern": {
+      "title": "Une plateforme moderne pour les personnes modernes",
+      "sections": [
+        "Le principal avantage de QUOTEX est sa qualité premium dans tout et il n'y a pas d'exception. La transparence de la plateforme, les technologies avancées, des conditions attractives pour les participants – tout cela nous rend uniques.",
+        "Grâce à la coopération avec des brokers fiables, nous avons obtenu un contrôle maximum sur les cotations par le client. Vous pouvez toujours vérifier tous les indicateurs vous-même !",
+        "En travaillant à créer un environnement confortable pour tous les utilisateurs de la plateforme, nous avons mis en œuvre la meilleure fonctionnalité en termes de gestion financière. La rapidité fulgurante des mises à jour des cotations et de l'interface crée le confort de travail avec la plateforme.",
+        "Notre service d'assistance mérite une attention particulière. Chaque membre du support est passionné par son travail. Réponse rapide 24/7 et un désir sincère d'aider, c'est pourquoi nous sommes en avance sur les plateformes alternatives. Nous faisons tout pour votre confort."
+      ]
+    },
+    "work": {
+      "title": "Comment fonctionne la plateforme ?",
+      "subtitle": "4 étapes simples",
+      "steps": [
+        {
+          "icon": "<img class=\"\" src=\"/static/site/img/about-us/about-us-work-step-2.png\" alt=\"step-2\" srcset=\"/static/site/img/about-us/about-us-work-step-2@2x.png 2x, /static/site/img/about-us/about-us-work-step-2@3x.png 3x\" />",
+          "title": "Installer",
+          "text": "la taille de la mise et le temps de clôture de la transaction."
+        },
+        {
+          "icon": "<img class=\"\" src=\"/static/site/img/about-us/about-us-work-step-3.png\" alt=\"step-3\" srcset=\"/static/site/img/about-us/about-us-work-step-3@2x.png 2x, /static/site/img/about-us/about-us-work-step-3@3x.png 3x\" />",
+          "title": "Nous faisons",
+          "text": "prévision selon le calendrier pour une période donnée."
+        },
+        {
+          "icon": "<img class=\"\" src=\"/static/site/img/about-us/about-us-work-step-4.png\" alt=\"step-4\" srcset=\"/static/site/img/about-us/about-us-work-step-4@2x.png 2x, /static/site/img/about-us/about-us-work-step-4@3x.png 3x\" />",
+          "title": "Nous obtenons",
+          "text": "le résultat de la transaction."
+        }
+      ]
+    },
+    "problem": "Le problème est que toutes les opportunités sont généralement fournies en privé à un cercle restreint de personnes. Et participer au trading en bourse, selon la majorité, est compliqué. Brokers, bourses — tout cela est incompréhensible pour une personne ordinaire. C'est pourquoi nous créons une plateforme publique pour tous.",
+    "demo": {
+      "title": "Des doutes ?<br/> Pratiquez sans risque avec un compte démo.",
+      "text": "Nous sommes ouverts à nos visiteurs. Par conséquent, si vous avez des doutes parmi des centaines de projets liés au trading en bourse, nous nous empressons de vous rassurer. Sur notre site, vous pouvez utiliser un compte démo. Cela n'a rien à voir avec de l'argent réel. Vous pouvez donc tester le mécanisme de la plateforme en toute sécurité et sans risque. <span>QUOTEX : pendant que les autres doutent, vous agissez !</span>",
+      "button": "Compte démo",
+      "upper_text": "QUOTEX : pendant que les autres doutent, vous agissez !"
+    },
+    "innovation": {
+      "title": "Quotex : Plateforme d'Innovation<br/> Trading d'Actifs Digitaux",
+      "button": [
+        {
+          "class": "about_us__innovation-real",
+          "text": "Ouvrir un compte réel"
+        },
+        {
+          "class": "about_us__innovation-demo",
+          "text": "Compte démo"
+        }
+      ]
+    }
+  },
+  "market": {
+    "title": "Quotex Market Pakistan - Site officiel de QxBroker Pakistan",
+    "description": "Site officiel de Quotex Market Pakistan pour la plateforme de trading d'investissement intelligent. Inscrivez-vous et obtenez un compte démo de 10 000 USD pour vous entraîner. Rejoignez dès maintenant la plateforme de trading Quotex Market Pakistan !",
+    "main_platform_title": "Plateforme innovante pour des investissements intelligents",
+    "main_platform_subtitle": "Inscrivez-vous et obtenez 10 000 USD sur votre compte démo pour apprendre à trader.",
+    "main_platform_button": "Créer un compte gratuit",
+    "main_platform_help": "Le dépôt minimum pour commencer le trading réel est de 10 USD",
+    "main_features_title": "Fonctionnalités de la plateforme",
+    "main_features_subtitle": "Nous améliorons régulièrement notre plateforme pour rendre votre trading confortable et sûr.",
+    "main_features_items": [
+      {
+        "title": "Interface conviviale",
+        "description": "Vous avez accès à tous les instruments de trading dont vous avez besoin, et leur rapidité est impressionnante.",
+        "icon": "icon__features-user-friendly-interface",
+        "link_text": "S'inscrire"
+      },
+      {
+        "title": "Signaux intégrés",
+        "description": "Des signaux avec un taux de précision de 87 % vous aideront à construire une stratégie rentable.",
+        "icon": "icon__features-integrated-signals",
+        "link_text": "Essayer"
+      },
+      {
+        "title": "Indicateurs de trading",
+        "description": "Nous avons rassemblé les indicateurs de trading les plus utiles pour vous. Testez-les sur un compte démo pour voir lesquels conviennent le mieux à votre style de trading.",
+        "icon": "icon__features-trading-indicators",
+        "link_text": "Explorer"
+      },
+      {
+        "title": "Support 24/7",
+        "description": "Notre personnel de support hautement qualifié est prêt à vous aider à tout moment.",
+        "icon": "icon__features-support",
+        "link_text": "Soumettre une demande"
+      },
+      {
+        "title": "Programmes de bonus",
+        "description": "Participez à des tournois et à des cadeaux pour obtenir des bonus.",
+        "icon": "icon__features-bonus-programs",
+        "link_text": "Obtenir un bonus"
+      },
+      {
+        "title": "Dépôts et retraits",
+        "description": "Différentes options de dépôt et retrait rapide des fonds. Le dépôt minimum est de seulement 10 USD.",
+        "icon": "icon__features-deposits-withdrawals",
+        "link_text": "Commencer à trader"
+      }
+    ],
+    "demo_main": {
+      "text_items": [
+        "Tradez en démo – aucune inscription requise !",
+        "Ou inscrivez-vous pour accéder à des fonctionnalités supplémentaires."
+      ],
+      "links": [
+        "Essayer la démo",
+        "Créer un compte"
+      ]
+    },
+    "main_capital": {
+      "title": "Faites croître votre capital en faisant les bonnes prévisions de trading",
+      "subtitle": "Le prix va-t-il monter ou descendre ? Prédisez le mouvement d'un actif et placez une transaction.",
+      "link_text": "Essayer gratuitement",
+      "text": "Entraînez-vous sur un compte démo sans inscription."
+    },
+    "main_capital_items": [
+      {
+        "text": "1. Sélectionnez un actif",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"25\" viewBox=\"0 0 24 25\" fill=\"none\"><path d=\"M2 2.5L5 11.5L7 7.5L11 5.5L2 2.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M16 13.5V19.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M13 16.5H19\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M16 23.5C19.866 23.5 23 20.366 23 16.5C23 12.634 19.866 9.5 16 9.5C12.134 9.5 9 12.634 9 16.5C9 20.366 12.134 23.5 16 23.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/></svg>"
+      },
+      {
+        "text": "2. Surveillez le graphique",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"22\" height=\"23\" viewBox=\"0 0 22 23\" fill=\"none\"><path d=\"M1 11.5H6L9 6.5L13 16.5L16 11.5H21\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M19 1.5H3C1.89543 1.5 1 2.39543 1 3.5V19.5C1 20.6046 1.89543 21.5 3 21.5H19C20.1046 21.5 21 20.6046 21 19.5V3.5C21 2.39543 20.1046 1.5 19 1.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/></svg>"
+      },
+      {
+        "text": "3. Passez une transaction",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"23\" viewBox=\"0 0 24 23\" fill=\"none\"><path d=\"M14 6.49993L11.828 8.67193C11.0779 9.42181 10.0607 9.84307 9 9.84307C7.93934 9.84307 6.92211 9.42181 6.172 8.67193L6 8.49993L10.929 3.57093C12.2552 2.24507 14.0537 1.50024 15.929 1.50024C17.8043 1.50024 19.6028 2.24507 20.929 3.57093C22.0427 4.68473 22.7528 6.13836 22.9468 7.70145C23.1408 9.26453 22.8076 10.8477 22 12.1999\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M15.266 9.766L18.879 13.379C19.4414 13.9416 19.7573 14.7045 19.7573 15.5C19.7573 16.2955 19.4414 17.0584 18.879 17.621L17.243 19.257C16.6858 19.8143 16.0243 20.2563 15.2963 20.5579C14.5683 20.8595 13.788 21.0147 13 21.0147C12.212 21.0147 11.4317 20.8595 10.7037 20.5579C9.97563 20.2563 9.31415 19.8143 8.75699 19.257L3.07099 13.571C1.74513 12.2448 1.00031 10.4463 1.00031 8.571C1.00031 6.69571 1.74513 4.8972 3.07099 3.571C4.37823 2.26011 6.14876 1.51619 7.99999 1.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M18.391 18.109L14.5 14.219\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M15.5129 20.465L11.8829 16.835\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/></svg>"
+      },
+      {
+        "text": "4. Obtenez le résultat",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"25\" viewBox=\"0 0 24 25\" fill=\"none\"><path d=\"M7 13.5H1V1.5H19V9.671\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M11 12.5V16.5C11 18.157 13.686 19.5 17 19.5C20.314 19.5 23 18.157 23 16.5V12.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M11 16.5V20.5C11 22.157 13.686 23.5 17 23.5C20.314 23.5 23 22.157 23 20.5V16.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M17 15.5C20.3137 15.5 23 14.1569 23 12.5C23 10.8431 20.3137 9.5 17 9.5C13.6863 9.5 11 10.8431 11 12.5C11 14.1569 13.6863 15.5 17 15.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M10 8.5C10.5523 8.5 11 8.05228 11 7.5C11 6.94772 10.5523 6.5 10 6.5C9.44772 6.5 9 6.94772 9 7.5C9 8.05228 9.44772 8.5 10 8.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M10 8.5C10.5523 8.5 11 8.05228 11 7.5C11 6.94772 10.5523 6.5 10 6.5C9.44772 6.5 9 6.94772 9 7.5C9 8.05228 9.44772 8.5 10 8.5Z\" fill=\"white\"/></svg>"
+      }
+    ],
+    "reviews": {
+      "title": "Ce que disent nos clients",
+      "subtitle": "Nous avons demandé à nos clients de noter Quotex sur une échelle de cinq points.",
+      "button_text": "Voir tous les avis",
+      "lists": [
+        {
+          "name": "Gabriel",
+          "date": "30 janvier 2023",
+          "label": "Gagné",
+          "text": "Je suis très satisfait de tout jusqu'à présent ; aucune erreur n'a été trouvée. Je tiens également à dire que le représentant du service est très poli et compétent.",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Julien",
+          "date": "22 juillet 2021",
+          "label": "Gagné",
+          "text": "Tout est pratique, il y a toutes sortes de bonus à compléter, et de nombreuses devises sont disponibles. Jusqu'à présent, Quotex est le meilleur courtier pour moi !",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Olivier",
+          "date": "18 avril 2021",
+          "label": "Gagné",
+          "text": "Cela ne plante pas, fonctionne très bien, pas de bonnes cartes pendant le DUT, toujours satisfait des bonus. Je le recommande de tout cœur. Je l'utilise en 2021.",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Luc",
+          "date": "5 novembre 2020",
+          "label": "Gagné",
+          "text": "La plateforme de trading est également pratique, les retraits et dépôts sont rapides, je trade moi-même depuis 3 ans, je suis généralement satisfait, je recommande !",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Matthieu",
+          "date": "12 août 2020",
+          "label": "Gagné",
+          "text": "Une application merveilleuse où vous pouvez gagner de l'argent facilement et simplement ! Si vous ne vous êtes pas encore inscrit, inscrivez-vous maintenant et vous gagnerez bientôt de l'argent !",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Antoine",
+          "date": "15 mars 2020",
+          "label": "Gagné",
+          "text": "Excellent courtier, beaucoup d'outils pour le trading, interface très conviviale et graphiques clairs, je les recommande vivement, mes chers.",
+          "button_text": "Lire la suite"
+        }
+      ]
+    },
+    "main_appendix": {
+      "title": "L'application mobile toujours à portée de main",
+      "subtitle": "Téléchargez notre application de trading conviviale sur votre mobile et commencez à trader."
+    },
+    "questions": {
+      "title": "Questions fréquemment posées",
+      "subtitle": "Consultez ici les questions les plus courantes des nouveaux traders.",
+      "queries": [
+        {
+          "q": "Comment apprendre à trader ?",
+          "a": "Inscrivez-vous et commencez à pratiquer sur un compte démo gratuit. C'est comme le trading réel, sauf que des fonds virtuels sont utilisés."
+        },
+        {
+          "q": "Combien de temps prend un retrait ?",
+          "a": "En général, un retrait peut prendre de 1 à 5 jours, à partir de la date de votre demande. Le temps réel dépendra du volume actuel des retraits traités simultanément. Nous faisons de notre mieux pour retirer vos fonds dès que possible."
+        },
+        {
+          "q": "Qu'est-ce qu'une plateforme de trading et à quoi sert-elle ?",
+          "a": "Une plateforme de trading est une solution logicielle qui vous permet d'effectuer des opérations de trading avec différents instruments financiers. Vous aurez également accès à des données essentielles telles que les cotations des actifs, les positions en temps réel, le pourcentage de revenus, etc."
+        },
+        {
+          "q": "Puis-je trader avec un téléphone ou un appareil mobile ?",
+          "a": "Oui, la plateforme est optimisée pour fonctionner sur presque tous les ordinateurs modernes ou appareils mobiles. Vous pouvez utiliser la version navigateur ou l'application Android."
+        },
+        {
+          "q": "Quel est le dépôt minimum ?",
+          "a": "Le principal avantage est que vous n'avez pas besoin d'investir de grosses sommes pour trader sur la plateforme. Vous pouvez commencer simplement avec un dépôt de 10 USD."
+        },
+        {
+          "q": "Y a-t-il des frais de dépôt ou de retrait ?",
+          "a": "Non, le courtier ne facture aucun frais de dépôt/retrait. Cependant, sachez que de tels frais peuvent être appliqués par des prestataires de paiement tiers que vous pourriez utiliser, et ils peuvent également appliquer leur propre taux de conversion."
+        }
+      ]
+    },
+    "question_2": {
+      "title": "Vous avez d'autres questions ?",
+      "text": "Consultez toutes les questions dans",
+      "links": [
+        "la section FAQ",
+        "ou",
+        "contactez-nous"
+      ]
+    }
+  },
+  "trading": {
+    "title": "Trading Quotex Pakistan - Site officiel de trading QxBroker Pakistan",
+    "description": "Commencez le trading Quotex sur le site officiel de QxBroker pour la plateforme d’investissement intelligent. Inscrivez-vous et obtenez 10 000 USD sur votre compte démo Quotex pour vous entraîner.",
+    "keywords": "trading quotex, signaux quotex, codes promo quotex, bonus quotex, quotex pakistan, stratégie quotex, retrait quotex, trading binaire, trading d’options digitales, dépôt quotex",
+    "faqs": [
+      {
+        "q": "Le trading Quotex est-il sûr ?",
+        "a": "Oui, le trading Quotex est sûr lorsque vous utilisez une bonne gestion des risques et une discipline appropriée."
+      },
+      {
+        "q": "Puis-je retirer le bonus Quotex ?",
+        "a": "Le bonus lui-même ne peut pas être retiré, mais les profits réalisés grâce au bonus sont entièrement retirables."
+      },
+      {
+        "q": "Quotex est-il légal au Pakistan ?",
+        "a": "Oui, Quotex est accessible et largement utilisé au Pakistan. Il n’est pas officiellement interdit."
+      },
+      {
+        "q": "Quotex propose-t-il des signaux de trading en temps réel ?",
+        "a": "Oui, Quotex fournit des indicateurs et nous proposons des signaux de trading en temps réel avec une grande précision."
+      },
+      {
+        "q": "Combien puis-je gagner quotidiennement sur Quotex ?",
+        "a": "La plupart des traders visent des profits quotidiens de 2 à 5 %, selon la stratégie et l’exécution."
+      }
+    ],
+    "main_platform_title": "Trading Quotex – Plateforme n°1 d’options binaires",
+    "main_platform_subtitle": "Inscrivez-vous et recevez 10 000 USD sur votre compte démo Quotex pour apprendre à trader.",
+    "main_platform_button": "Créer un compte gratuit",
+    "main_platform_help": "Le dépôt minimum pour commencer le trading réel est de 10 USD",
+    "main_features_title": "Fonctionnalités de la plateforme",
+    "main_features_subtitle": "Bienvenue sur la ressource la plus fiable et la plus conviviale pour le trading Quotex, conçue pour les traders recherchant des résultats réels, des stratégies intelligentes et des conseils clairs.",
+    "main_features_items": [
+      {
+        "title": "Interface conviviale",
+        "description": "Vous avez accès à tous les instruments de trading nécessaires, avec une vitesse impressionnante.",
+        "icon": "icon__features-user-friendly-interface",
+        "link_text": "S’inscrire"
+      },
+      {
+        "title": "Signaux haute précision",
+        "description": "Des signaux avec un taux de précision de 90 % vous aideront à construire une stratégie rentable.",
+        "icon": "icon__features-integrated-signals",
+        "link_text": "Essayer"
+      },
+      {
+        "title": "Indicateurs de trading Quotex réels",
+        "description": "Nous avons rassemblé les indicateurs de trading les plus utiles. Testez-les sur un compte démo pour trouver ceux qui correspondent à votre style de trading.",
+        "icon": "icon__features-trading-indicators",
+        "link_text": "Explorer"
+      },
+      {
+        "title": "Support 24/7",
+        "description": "Notre équipe d’assistance hautement qualifiée est prête à vous aider à tout moment.",
+        "icon": "icon__features-support",
+        "link_text": "Envoyer une demande"
+      },
+      {
+        "title": "Codes promo et bonus",
+        "description": "Participez à des tournois et à des cadeaux pour obtenir des bonus.",
+        "icon": "icon__features-bonus-programs",
+        "link_text": "Obtenir un bonus"
+      },
+      {
+        "title": "Guide de dépôt et de retrait",
+        "description": "Plusieurs options de dépôt et des retraits rapides. Le dépôt minimum est de seulement 10 USD.",
+        "icon": "icon__features-deposits-withdrawals",
+        "link_text": "Commencer à trader"
+      }
+    ],
+    "demo_main": {
+      "text_items": [
+        "Tradez en mode démo – aucune inscription requise !",
+        "Ou créez un compte personnel pour accéder à des fonctionnalités supplémentaires."
+      ],
+      "links": [
+        "Essayer la démo",
+        "Créer un compte"
+      ]
+    },
+    "main_capital": {
+      "title": "Qu’est-ce que le trading Quotex ?",
+      "subtitle": "Le trading Quotex consiste à trader des options binaires digitales sur la plateforme Quotex, un courtier en ligne utilisé mondialement pour des opportunités de profit à court terme.",
+      "link_text": "Essayer gratuitement",
+      "text": "Entraînez-vous sur un compte démo sans inscription."
+    },
+    "main_capital_items": [
+      {
+        "text": "1. Sélectionner un actif",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"25\" viewBox=\"0 0 24 25\" fill=\"none\"><path d=\"M2 2.5L5 11.5L7 7.5L11 5.5L2 2.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M16 13.5V19.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M13 16.5H19\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M16 23.5C19.866 23.5 23 20.366 23 16.5C23 12.634 19.866 9.5 16 9.5C12.134 9.5 9 12.634 9 16.5C9 20.366 12.134 23.5 16 23.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/></svg>"
+      },
+      {
+        "text": "2. Analyser le graphique",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"22\" height=\"23\" viewBox=\"0 0 22 23\" fill=\"none\"><path d=\"M1 11.5H6L9 6.5L13 16.5L16 11.5H21\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M19 1.5H3C1.89543 1.5 1 2.39543 1 3.5V19.5C1 20.6046 1.89543 21.5 3 21.5H19C20.1046 21.5 21 20.6046 21 19.5V3.5C21 2.39543 20.1046 1.5 19 1.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/></svg>"
+      },
+      {
+        "text": "3. Passer une transaction",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"23\" viewBox=\"0 0 24 23\" fill=\"none\">...</svg>"
+      },
+      {
+        "text": "4. Obtenir le résultat",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"25\" viewBox=\"0 0 24 25\" fill=\"none\">...</svg>"
+      }
+    ],
+    "reviews": {
+      "title": "Pourquoi le trading Quotex est populaire en 2026 ?",
+      "subtitle": "Quotex est devenu l’une des plateformes les plus recherchées.",
+      "button_text": "Voir tous les avis",
+      "lists": [
+        {
+          "name": "Gabriel",
+          "date": "30 janvier 2023",
+          "label": "Gagné",
+          "text": "Je suis très satisfait jusqu’à présent ; aucune erreur constatée. Le service client est également très poli et compétent.",
+          "button_text": "Lire plus"
+        },
+        {
+          "name": "Julien",
+          "date": "22 juillet 2021",
+          "label": "Gagné",
+          "text": "Tout est pratique, il y a de nombreux bonus et plusieurs devises disponibles. Jusqu’à présent, Quotex est le meilleur courtier pour moi !",
+          "button_text": "Lire plus"
+        },
+        {
+          "name": "Olivier",
+          "date": "18 avril 2021",
+          "label": "Gagné",
+          "text": "Fonctionne très bien, sans problème, toujours satisfait des bonus. Je recommande vivement.",
+          "button_text": "Lire plus"
+        },
+        {
+          "name": "Luc",
+          "date": "5 novembre 2020",
+          "label": "Gagné",
+          "text": "La plateforme est pratique, les retraits et dépôts sont rapides. Globalement très satisfait, je recommande.",
+          "button_text": "Lire plus"
+        },
+        {
+          "name": "Matthieu",
+          "date": "12 août 2020",
+          "label": "Gagné",
+          "text": "Une application formidable pour gagner de l’argent facilement ! Si vous n’êtes pas encore inscrit, commencez dès maintenant.",
+          "button_text": "Lire plus"
+        },
+        {
+          "name": "Antoine",
+          "date": "15 mars 2020",
+          "label": "Gagné",
+          "text": "Excellent courtier, nombreux outils de trading, graphiques clairs et très intuitifs. Je recommande vivement.",
+          "button_text": "Lire plus"
+        }
+      ]
+    },
+    "main_appendix": {
+      "title": "Meilleure plateforme de trading Quotex pour les débutants",
+      "subtitle": "Téléchargez notre application de trading conviviale sur votre mobile et commencez à trader."
+    },
+    "questions": {
+      "title": "Questions fréquemment posées",
+      "subtitle": "Consultez ici les questions les plus courantes des nouveaux traders.",
+      "queries": [
+        {
+          "q": "Comment apprendre à trader ?",
+          "a": "Inscrivez-vous et commencez à pratiquer sur un compte démo gratuit. C'est comme le trading réel, sauf que des fonds virtuels sont utilisés."
+        },
+        {
+          "q": "Combien de temps prend un retrait ?",
+          "a": "En général, un retrait peut prendre de 1 à 5 jours, à partir de la date de votre demande. Le temps réel dépendra du volume actuel des retraits traités simultanément. Nous faisons de notre mieux pour retirer vos fonds dès que possible."
+        },
+        {
+          "q": "Qu'est-ce qu'une plateforme de trading et à quoi sert-elle ?",
+          "a": "Une plateforme de trading est une solution logicielle qui vous permet d'effectuer des opérations de trading avec différents instruments financiers. Vous aurez également accès à des données essentielles telles que les cotations des actifs, les positions en temps réel, le pourcentage de revenus, etc."
+        },
+        {
+          "q": "Puis-je trader avec un téléphone ou un appareil mobile ?",
+          "a": "Oui, la plateforme est optimisée pour fonctionner sur presque tous les ordinateurs modernes ou appareils mobiles. Vous pouvez utiliser la version navigateur ou l'application Android."
+        },
+        {
+          "q": "Quel est le dépôt minimum ?",
+          "a": "Le principal avantage est que vous n'avez pas besoin d'investir de grosses sommes pour trader sur la plateforme. Vous pouvez commencer simplement avec un dépôt de 10 USD."
+        },
+        {
+          "q": "Y a-t-il des frais de dépôt ou de retrait ?",
+          "a": "Non, le courtier ne facture aucun frais de dépôt/retrait. Cependant, sachez que de tels frais peuvent être appliqués par des prestataires de paiement tiers que vous pourriez utiliser, et ils peuvent également appliquer leur propre taux de conversion."
+        }
+      ]
+    },
+    "question_2": {
+      "title": "Vous avez d'autres questions ?",
+      "text": "Consultez toutes les questions dans",
+      "links": [
+        "la section FAQ",
+        "ou",
+        "contactez-nous"
+      ]
+    }
+  },
+  "qxbrokercom": {
+    "title": "QxBroker.com - Site officiel de QxBroker Pakistan",
+    "description": "QxBroker.com, site officiel de Quotex Pakistan pour la plateforme de trading d'investissement intelligent. Inscrivez-vous et obtenez un compte démo de 10 000 USD pour vous entraîner. Rejoignez dès maintenant la plateforme de trading Quotex Market Pakistan !"
+  },
+  "demo": {
+    "title": "Quotex Démo – Compte d'entraînement gratuit de 10 000 $ - Trading QxBroker",
+    "description": "Commencez avec le compte démo Quotex et entraînez-vous sans risque avec un solde virtuel de 10 000 $. Maîtrisez les stratégies, les signaux et les configurations de trading en 1 minute pour trader en toute confiance.",
+    "keywords": "quotex démo, compte démo quotex, compte d'entraînement quotex, trading démo quotex, démo gratuite quotex, quotex démo Pakistan, signaux quotex, stratégie quotex",
+    "faqs": [
+      {
+        "q": "Le trading Quotex est-il sûr ?",
+        "a": "Oui, le trading Quotex est sûr lorsque la gestion des risques et la discipline appropriées sont appliquées."
+      },
+      {
+        "q": "Puis-je retirer le bonus de Quotex ?",
+        "a": "Le bonus lui-même ne peut pas être retiré, mais les bénéfices réalisés grâce au bonus sont entièrement retirables."
+      },
+      {
+        "q": "Quotex est-il légal au Pakistan ?",
+        "a": "Oui, Quotex est accessible et largement utilisé au Pakistan. Il n’est pas officiellement interdit."
+      },
+      {
+        "q": "Quotex propose-t-il des signaux de trading en temps réel ?",
+        "a": "Oui, Quotex fournit des indicateurs, et nous proposons des signaux de trading en temps réel à haute précision."
+      },
+      {
+        "q": "Combien puis-je gagner quotidiennement sur Quotex ?",
+        "a": "La plupart des traders visent des profits quotidiens de 2 à 5 %, selon la stratégie et l’exécution."
+      }
+    ],
+    "main_platform_title": "Quotex Démo – Compte d'entraînement gratuit pour un trading sûr et intelligent",
+    "main_platform_subtitle": "Inscrivez-vous et recevez 10 000 USD sur votre compte démo Quotex pour apprendre à trader.",
+    "main_platform_button": "Créer un compte gratuit",
+    "main_platform_help": "Le dépôt minimum pour commencer le trading réel est de 10 USD",
+    "main_features_title": "Qu’est-ce que le compte démo Quotex ?",
+    "main_features_subtitle": "Le compte démo Quotex est un environnement d’entraînement gratuit où les traders peuvent trader avec des fonds virtuels. Il reflète les conditions réelles du marché et permet de tester des stratégies sans risque financier.",
+    "main_features_items": [
+      {
+        "title": "Solde virtuel de 10 000 $",
+        "description": "Quotex Démo offre à chaque trader un solde virtuel gratuit de 10 000 $ pour s'entraîner sans risque financier. Vous pouvez tester des stratégies, améliorer votre timing et comprendre le comportement du marché avant de passer en réel.",
+        "icon": "icon__features-user-friendly-interface",
+        "link_text": "S'inscrire"
+      },
+      {
+        "title": "Aucune inscription requise",
+        "description": "Vous pouvez accéder instantanément à la démo Quotex sans créer de compte ni fournir de données personnelles. Ouvrez simplement la plateforme, cliquez sur « Démo » et commencez à vous entraîner immédiatement.",
+        "icon": "icon__features-integrated-signals",
+        "link_text": "Essayer"
+      },
+      {
+        "title": "Trading sans risque",
+        "description": "Le compte démo utilise de l'argent virtuel, vous permettant de trader sans risquer de fonds réels. Cela vous aide à apprendre des stratégies et à gagner en confiance avant de déposer de l’argent réel.",
+        "icon": "icon__features-trading-indicators",
+        "link_text": "Explorer"
+      },
+      {
+        "title": "Graphiques du marché en temps réel",
+        "description": "Les graphiques de la démo Quotex évoluent en temps réel et reflètent les conditions réelles du marché, offrant une expérience identique au trading en direct.",
+        "icon": "icon__features-support",
+        "link_text": "Envoyer une demande"
+      },
+      {
+        "title": "Tous les actifs disponibles (forex, crypto, indices, actions)",
+        "description": "Tradez toutes les catégories d'actifs sur la démo Quotex : paires forex, cryptomonnaies, indices boursiers et matières premières.",
+        "icon": "icon__features-bonus-programs",
+        "link_text": "Voir les actifs"
+      },
+      {
+        "title": "Exécution rapide et interface simple",
+        "description": "Quotex offre une exécution rapide et fluide avec une interface intuitive, idéale pour les débutants comme pour les traders expérimentés.",
+        "icon": "icon__features-deposits-withdrawals",
+        "link_text": "Commencer à trader"
+      }
+    ],
+    "demo_main": {
+      "text_items": [
+        "Tradez en démo – aucune inscription requise !",
+        "Ou créez un compte personnel pour accéder à des fonctionnalités supplémentaires."
+      ],
+      "links": [
+        "Essayer la démo",
+        "Créer un compte"
+      ]
+    },
+    "main_capital": {
+      "title": "Comment utiliser la démo Quotex ?",
+      "subtitle": "Trader sans pratique mène à des pertes. Le compte démo Quotex vous permet de :",
+      "link_text": "Essayer gratuitement",
+      "text": "S'entraîner sur un compte démo sans inscription."
+    },
+    "main_capital_items": [
+      { "text": "1. Sélectionner un actif", "svg": "<svg ...></svg>" },
+      { "text": "2. Surveiller le graphique", "svg": "<svg ...></svg>" },
+      { "text": "3. Placer une transaction", "svg": "<svg ...></svg>" },
+      { "text": "4. Obtenir le résultat", "svg": "<svg ...></svg>" }
+    ],
+    "reviews": {
+      "title": "Meilleure plateforme de trading Quotex Démo en 2026 ?",
+      "subtitle": "Quotex est devenue l'une des plateformes les plus recherchées.",
+      "button_text": "Voir tous les avis",
+      "lists": [
+        {
+          "name": "Gabriel",
+          "date": "30 janvier 2023",
+          "label": "Gagné",
+          "text": "Je suis très satisfait jusqu’à présent, aucun problème rencontré. Le service client est poli et compétent.",
+          "button_text": "Lire plus"
+        },
+        {
+          "name": "Julien",
+          "date": "22 juillet 2021",
+          "label": "Gagné",
+          "text": "Tout est pratique, de nombreux bonus et plusieurs devises disponibles. Quotex est le meilleur courtier pour moi.",
+          "button_text": "Lire plus"
+        },
+        {
+          "name": "Olivier",
+          "date": "18 avril 2021",
+          "label": "Gagné",
+          "text": "Fonctionne très bien, aucun bug, toujours satisfait des bonus. Je recommande vivement.",
+          "button_text": "Lire plus"
+        },
+        {
+          "name": "Luc",
+          "date": "5 novembre 2020",
+          "label": "Gagné",
+          "text": "Plateforme pratique, retraits rapides et dépôts faciles. Je trade depuis 3 ans et je suis satisfait.",
+          "button_text": "Lire plus"
+        },
+        {
+          "name": "Matthieu",
+          "date": "12 août 2020",
+          "label": "Gagné",
+          "text": "Une excellente application pour gagner de l'argent simplement. Inscrivez-vous dès maintenant !",
+          "button_text": "Lire plus"
+        },
+        {
+          "name": "Antoine",
+          "date": "15 mars 2020",
+          "label": "Gagné",
+          "text": "Excellent courtier avec de nombreux outils, interface conviviale et graphiques clairs.",
+          "button_text": "Lire plus"
+        }
+      ]
+    },
+    "main_appendix": {
+      "title": "Meilleure plateforme de trading Quotex pour débutants",
+      "subtitle": "Téléchargez notre application de trading conviviale et commencez à trader."
+    },
+    "questions": {
+      "title": "Questions fréquemment posées",
+      "subtitle": "Consultez ici les questions les plus courantes des nouveaux traders.",
+      "queries": [
+        {
+          "q": "Comment apprendre à trader ?",
+          "a": "Inscrivez-vous et commencez à pratiquer sur un compte démo gratuit. C'est comme le trading réel, sauf que des fonds virtuels sont utilisés."
+        },
+        {
+          "q": "Combien de temps prend un retrait ?",
+          "a": "En général, un retrait peut prendre de 1 à 5 jours, à partir de la date de votre demande. Le temps réel dépendra du volume actuel des retraits traités simultanément. Nous faisons de notre mieux pour retirer vos fonds dès que possible."
+        },
+        {
+          "q": "Qu'est-ce qu'une plateforme de trading et à quoi sert-elle ?",
+          "a": "Une plateforme de trading est une solution logicielle qui vous permet d'effectuer des opérations de trading avec différents instruments financiers. Vous aurez également accès à des données essentielles telles que les cotations des actifs, les positions en temps réel, le pourcentage de revenus, etc."
+        },
+        {
+          "q": "Puis-je trader avec un téléphone ou un appareil mobile ?",
+          "a": "Oui, la plateforme est optimisée pour fonctionner sur presque tous les ordinateurs modernes ou appareils mobiles. Vous pouvez utiliser la version navigateur ou l'application Android."
+        },
+        {
+          "q": "Quel est le dépôt minimum ?",
+          "a": "Le principal avantage est que vous n'avez pas besoin d'investir de grosses sommes pour trader sur la plateforme. Vous pouvez commencer simplement avec un dépôt de 10 USD."
+        },
+        {
+          "q": "Y a-t-il des frais de dépôt ou de retrait ?",
+          "a": "Non, le courtier ne facture aucun frais de dépôt/retrait. Cependant, sachez que de tels frais peuvent être appliqués par des prestataires de paiement tiers que vous pourriez utiliser, et ils peuvent également appliquer leur propre taux de conversion."
+        }
+      ]
+    },
+    "question_2": {
+      "title": "Vous avez d'autres questions ?",
+      "text": "Consultez toutes les questions dans",
+      "links": [
+        "la section FAQ",
+        "ou",
+        "contactez-nous"
+      ]
+    }
+  },
+  "login": {
+    "title": "Connexion Quotex – Trading Quotex QxBroker Pakistan",
+    "description": "Accédez en toute sécurité à votre compte Quotex. Connectez-vous à un compte démo ou réel, résolvez les problèmes de connexion, récupérez votre mot de passe et tradez instantanément sur ordinateur ou mobile.",
+    "keywords": "connexion quotex, se connecter quotex, connexion demo quotex, connexion application quotex, connexion compte quotex, connexion trading quotex, connexion quotex pakistan",
+    "faqs": [
+      {
+        "q": "Comment se connecter à Quotex ?",
+        "a": "Pour vous connecter à Quotex, ouvrez le site officiel ou l'application, cliquez sur Connexion, entrez votre email et mot de passe ou utilisez la connexion Google/Facebook pour accéder instantanément à votre compte."
+      },
+      {
+        "q": "La connexion Quotex est-elle gratuite ?",
+        "a": "Oui, la connexion Quotex est entièrement gratuite. Vous pouvez accéder au compte démo sans dépôt et passer à un compte réel à tout moment après la connexion."
+      },
+      {
+        "q": "Pourquoi ma connexion Quotex ne fonctionne-t-elle pas ?",
+        "a": "Les problèmes de connexion surviennent généralement en raison d'un mot de passe incorrect, d'un email non vérifié, d'une application obsolète ou du cache du navigateur. Réinitialisez votre mot de passe ou mettez à jour l'application pour résoudre le problème."
+      },
+      {
+        "q": "Comment me connecter au compte démo Quotex ?",
+        "a": "Vous pouvez vous connecter instantanément au compte démo en sélectionnant 'Solde Démo' après la connexion. Il fournit 10 000 $ de fonds virtuels pour trader sans risque."
+      },
+      {
+        "q": "Puis-je me connecter à Quotex sur mobile ?",
+        "a": "Oui, vous pouvez vous connecter à Quotex via l'application Android ou iOS. La connexion mobile offre une exécution rapide, des graphiques en temps réel et toutes les fonctionnalités de trading."
+      },
+      {
+        "q": "La connexion Quotex est-elle disponible au Pakistan ?",
+        "a": "Oui, la connexion Quotex fonctionne au Pakistan sans VPN. Les utilisateurs peuvent accéder aux comptes de trading démo et réel via le site ou l'application mobile."
+      },
+      {
+        "q": "Comment récupérer mon mot de passe de connexion Quotex ?",
+        "a": "Cliquez sur 'Mot de passe oublié' sur la page de connexion Quotex, saisissez votre email enregistré, suivez le lien de réinitialisation et créez un nouveau mot de passe pour retrouver l'accès."
+      },
+      {
+        "q": "La connexion Quotex est-elle sécurisée ?",
+        "a": "Oui, la connexion Quotex est sécurisée avec un chiffrement SSL et des systèmes d'authentification protégés. Connectez-vous toujours via le site officiel ou l'application pour une sécurité maximale."
+      }
+    ],
+    "main_platform_title": "Connexion Quotex – Accès sécurisé à votre compte de trading",
+    "main_platform_subtitle": "Quotex est rapide, simple et sécurisé.",
+    "main_platform_button": "Connexion",
+    "main_platform_help": "Le dépôt minimum pour commencer à trader en réel est de 10 USD",
+    "main_features_title": "Comment se connecter à Quotex ?",
+    "main_features_subtitle": "Se connecter à Quotex prend moins d'une minute.",
+    "main_features_items": [
+      {
+        "title": "Ouvrez la plateforme officielle Quotex",
+        "description": "Vous avez accès à tous les instruments de trading nécessaires et leur vitesse est impressionnante.",
+        "icon": "icon__features-user-friendly-interface",
+        "link_text": "Connexion"
+      },
+      {
+        "title": "Aucune inscription requise",
+        "description": "Vous pouvez accéder immédiatement au démo Quotex sans créer de compte ni saisir de données personnelles. Ouvrez simplement la plateforme, cliquez sur 'Démo' et commencez à pratiquer immédiatement avec toutes les fonctionnalités.",
+        "icon": "icon__features-integrated-signals",
+        "link_text": "Essayer"
+      },
+      {
+        "title": "Trading sans risque",
+        "description": "Le compte démo utilise de l'argent virtuel, vous permettant de trader sans risquer de fonds réels. Cela vous aide à apprendre des stratégies, tester des indicateurs et gagner en confiance avant de déposer de l'argent réel.",
+        "icon": "icon__features-trading-indicators",
+        "link_text": "Explorer"
+      },
+      {
+        "title": "Graphiques de marché en temps réel",
+        "description": "Les graphiques démo de Quotex évoluent en temps réel, reflétant les conditions réelles du marché. Cela garantit que vos trades d'entraînement reflètent le comportement réel des prix, offrant une expérience de trading réaliste identique au marché réel.",
+        "icon": "icon__features-support",
+        "link_text": "Soumettre une demande"
+      },
+      {
+        "title": "Tous les actifs disponibles (forex, crypto, indices, actions)",
+        "description": "Vous pouvez trader tous les principaux actifs sur le démo Quotex : paires forex, cryptomonnaies, indices boursiers et matières premières. Cela vous permet d'explorer plusieurs marchés et de trouver les meilleurs actifs pour votre stratégie.",
+        "icon": "icon__features-bonus-programs",
+        "link_text": "Voir les actifs"
+      },
+      {
+        "title": "Exécution rapide & interface facile",
+        "description": "Quotex offre une exécution rapide et fluide des trades avec une interface facile à utiliser, adaptée aux débutants. Vous pouvez placer des trades rapidement, changer les périodes, appliquer des indicateurs et naviguer dans les graphiques sans complexité.",
+        "icon": "icon__features-deposits-withdrawals",
+        "link_text": "Commencer à trader"
+      }
+    ],
+    "demo_main": {
+      "text_items": [
+        "Tradez sur le démo – aucune inscription requise !",
+        "Ou créez un compte personnel pour accéder à des fonctionnalités supplémentaires."
+      ],
+      "links": [
+        "Essayer le démo",
+        "Créer un compte"
+      ]
+    },
+    "main_capital": {
+      "title": "Connexion au compte démo Quotex – Pratique sans risque",
+      "subtitle": "La connexion au compte démo Quotex permet aux utilisateurs d'accéder à un compte d'entraînement gratuit avec un solde virtuel de 10 000 $.",
+      "link_text": "Essayer gratuitement",
+      "text": "Pratiquez sur un compte démo sans inscription."
+    },
+    "main_capital_items": [
+      {
+        "text": "1. Sélectionnez un actif",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"25\" viewBox=\"0 0 24 25\" fill=\"none\"><path d=\"M2 2.5L5 11.5L7 7.5L11 5.5L2 2.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M16 13.5V19.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M13 16.5H19\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M16 23.5C19.866 23.5 23 20.366 23 16.5C23 12.634 19.866 9.5 16 9.5C12.134 9.5 9 12.634 9 16.5C9 20.366 12.134 23.5 16 23.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/></svg>"
+      },
+      {
+        "text": "2. Surveillez le graphique",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"22\" height=\"23\" viewBox=\"0 0 22 23\" fill=\"none\"><path d=\"M1 11.5H6L9 6.5L13 16.5L16 11.5H21\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M19 1.5H3C1.89543 1.5 1 2.39543 1 3.5V19.5C1 20.6046 1.89543 21.5 3 21.5H19C20.1046 21.5 21 20.6046 21 19.5V3.5C21 2.39543 20.1046 1.5 19 1.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/></svg>"
+      },
+      {
+        "text": "3. Passez un trade",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"23\" viewBox=\"0 0 24 23\" fill=\"none\"><path d=\"M14 6.49993L11.828 8.67193C11.0779 9.42181 10.0607 9.84307 9 9.84307C7.93934 9.84307 6.92211 9.42181 6.172 8.67193L6 8.49993L10.929 3.57093C12.2552 2.24507 14.0537 1.50024 15.929 1.50024C17.8043 1.50024 19.6028 2.24507 20.929 3.57093C22.0427 4.68473 22.7528 6.13836 22.9468 7.70145C23.1408 9.26453 22.8076 10.8477 22 12.1999\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M15.266 9.766L18.879 13.379C19.4414 13.9416 19.7573 14.7045 19.7573 15.5C19.7573 16.2955 19.4414 17.0584 18.879 17.621L17.243 19.257C16.6858 19.8143 16.0243 20.2563 15.2963 20.5579C14.5683 20.8595 13.788 21.0147 13 21.0147C12.212 21.0147 11.4317 20.8595 10.7037 20.5579C9.97563 20.2563 9.31415 19.8143 8.75699 19.257L3.07099 13.571C1.74513 12.2448 1.00031 10.4463 1.00031 8.571C1.00031 6.69571 1.74513 4.8972 3.07099 3.571C4.37823 2.26011 6.14876 1.51619 7.99999 1.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M18.391 18.109L14.5 14.219\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M15.5129 20.465L11.8829 16.835\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/></svg>"
+      },
+      {
+        "text": "4. Obtenez le résultat",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"25\" viewBox=\"0 0 24 25\" fill=\"none\"><path d=\"M7 13.5H1V1.5H19V9.671\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M11 12.5V16.5C11 18.157 13.686 19.5 17 19.5C20.314 19.5 23 18.157 23 16.5V12.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M11 16.5V20.5C11 22.157 13.686 23.5 17 23.5C20.314 23.5 23 22.157 23 20.5V16.5\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\"/><path d=\"M17 15.5C20.3137 15.5 23 14.1569 23 12.5C23 10.8431 20.3137 9.5 17 9.5C13.6863 9.5 11 10.8431 11 12.5C11 14.1569 13.6863 15.5 17 15.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M10 8.5C10.5523 8.5 11 8.05228 11 7.5C11 6.94772 10.5523 6.5 10 6.5C9.44772 6.5 9 6.94772 9 7.5C9 8.05228 9.44772 8.5 10 8.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-miterlimit=\"10\" stroke-linecap=\"square\"/><path d=\"M10 8.5C10.5523 8.5 11 8.05228 11 7.5C11 6.94772 10.5523 6.5 10 6.5C9.44772 6.5 9 6.94772 9 7.5C9 8.05228 9.44772 8.5 10 8.5Z\" fill=\"white\"/></svg>"
+      }
+    ],
+    "reviews": {
+      "title": "Meilleur trading Quotex en 2026 ?",
+      "subtitle": "Quotex est devenu l'une des plateformes les plus recherchées.",
+      "button_text": "Voir tous les avis",
+      "lists": [
+        {
+          "name": "Gabriel",
+          "date": "30 janvier 2023",
+          "label": "Gagné",
+          "text": "Je suis très satisfait jusqu'à présent ; aucune erreur trouvée. Le représentant du service est également très poli et compétent.",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Julien",
+          "date": "22 juillet 2021",
+          "label": "Gagné",
+          "text": "Tout est pratique, il y a toutes sortes de bonus, et de nombreuses devises sont disponibles. Jusqu'à présent, Quotex est le meilleur courtier pour moi !",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Olivier",
+          "date": "18 avril 2021",
+          "label": "Gagné",
+          "text": "Ça ne bloque pas, fonctionne très bien, toujours satisfait des bonus. Je le recommande chaleureusement. Je l'utilise en 2021.",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Luc",
+          "date": "5 novembre 2020",
+          "label": "Gagné",
+          "text": "La plateforme de trading est également pratique, les retraits et dépôts rapides, je trade depuis 3 ans, globalement satisfait, je recommande !",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Matthieu",
+          "date": "12 août 2020",
+          "label": "Gagné",
+          "text": "Une application merveilleuse où vous pouvez gagner de l'argent facilement ! Si vous ne vous êtes pas encore inscrit, inscrivez-vous maintenant et vous gagnerez bientôt de l'argent !",
+          "button_text": "Lire la suite"
+        },
+        {
+          "name": "Antoine",
+          "date": "15 mars 2020",
+          "label": "Gagné",
+          "text": "Excellent courtier, beaucoup d'outils pour trader, très convivial et graphiques clairs, je les recommande vivement.",
+          "button_text": "Lire la suite"
+        }
+      ]
+    },
+    "main_appendix": {
+      "title": "Connexion Quotex sur l'application mobile (Android & iOS)",
+      "subtitle": "Téléchargez notre application de trading conviviale sur votre mobile et commencez à trader."
+    },
+    "questions": {
+      "title": "Questions fréquemment posées",
+      "subtitle": "Découvrez les questions les plus courantes des nouveaux traders.",
+      "queries": [
+        {
+          "q": "Comment se connecter à Quotex ?",
+          "a": "Pour vous connecter à Quotex, ouvrez le site officiel ou l'application, cliquez sur Connexion, entrez votre email et mot de passe ou utilisez Google/Facebook pour accéder instantanément à votre compte."
+        },
+        {
+          "q": "La connexion est-elle gratuite ?",
+          "a": "Oui, elle est totalement gratuite. Accédez au compte démo sans dépôt et passez à un compte réel après connexion."
+        },
+        {
+          "q": "Pourquoi ma connexion ne fonctionne-t-elle pas ?",
+          "a": "Les problèmes surviennent souvent à cause d'un mot de passe incorrect, d'un email non vérifié, d'une application obsolète ou du cache du navigateur. Réinitialisez votre mot de passe ou mettez à jour l'application."
+        },
+        {
+          "q": "Comment se connecter au compte démo ?",
+          "a": "Sélectionnez 'Solde Démo' après connexion pour accéder immédiatement au compte démo avec 10 000 $ virtuels."
+        },
+        {
+          "q": "Puis-je me connecter sur mobile ?",
+          "a": "Oui, avec l'application Android ou iOS, offrant exécution rapide, graphiques en temps réel et toutes les fonctionnalités de trading."
+        },
+        {
+          "q": "Disponible au Pakistan ?",
+          "a": "Oui, fonctionne sans VPN. Accès aux comptes démo et réels via site ou application mobile."
+        },
+        {
+          "q": "Comment récupérer mon mot de passe ?",
+          "a": "Cliquez sur 'Mot de passe oublié', entrez votre email, suivez le lien de réinitialisation et créez un nouveau mot de passe."
+        },
+        {
+          "q": "Est-ce sécurisé ?",
+          "a": "Oui, sécurisé par SSL et systèmes d'authentification. Connectez-vous toujours via le site ou l'application officielle."
+        }
+      ]
+    },
+    "question_2": {
+      "title": "Vous avez d'autres questions ?",
+      "text": "Consultez toutes les questions dans",
+      "links": [
+        "la section FAQ",
+        "ou",
+        "contactez-nous"
+      ]
+    }
+  },
+  "blogs": {
+    "title": "Blog – Site officiel de QxBroker Pakistan",
+    "description": "Site officiel de Quotex Pakistan pour la plateforme de trading d’investissement intelligent. Inscrivez-vous et obtenez un compte démo de 10 000 USD pour vous entraîner. Rejoignez dès maintenant la plateforme de trading Quotex Pakistan !",
+    "heading": "Tous les articles",
+    "posts": [
+      {
+        "slug": "how-to-make-quotex-account-in-pakistan",
+        "img": "/blog/how-to-make-quotex-account-in-pakistan.png",
+        "alt": "Comment créer un compte Quotex au Pakistan – Quotex Pakistan",
+        "publishedAt": "Oct 22 2025",
+        "publishedBy": "QxBroker Pakistan",
+        "title": "Comment créer un compte Quotex au Pakistan",
+        "likes": "8",
+        "readTime": "2 min de lecture"
+      },
+      {
+        "slug": "how-to-verify-quotex-account-in-pakistan",
+        "img": "/blog/how-to-verify-quotex-account-in-pakistan.webp",
+        "alt": "Comment vérifier un compte Quotex au Pakistan – Quotex Pakistan",
+        "publishedAt": "Oct 22 2025",
+        "publishedBy": "QxBroker Pakistan",
+        "title": "Comment vérifier un compte Quotex au Pakistan",
+        "likes": "21",
+        "readTime": "3 min de lecture"
+      },
+      {
+        "slug": "quotex-minimum-deposit-in-pakistan-2025",
+        "img": "/blog/ar3/quotex-minimum-deposit-in-pakistan.png",
+        "alt": "Dépôt minimum Quotex au Pakistan (Guide 2025) – Quotex Pakistan",
+        "publishedAt": "Nov 9 2025",
+        "publishedBy": "QxBroker Pakistan",
+        "title": "Dépôt minimum Quotex au Pakistan (Guide 2025)",
+        "likes": "10",
+        "readTime": "2 min de lecture"
+      },
+      {
+        "slug": "quotex-otc-1-minute-sureshot-strategy-2026",
+        "img": "/blog/quotex-1-minute-sureshot-strategy-2026.jpg",
+        "alt": "Dépôt minimum Quotex au Pakistan (Guide 2025) – Quotex Pakistan",
+        "publishedAt": "Nov 9 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Stratégie Quotex OTC 1 minute infaillible 2026",
+        "likes": "14",
+        "readTime": "2 min de lecture"
+      },
+      {
+        "slug": "quotex-top-6-1-minute-otc-binary-trading-strategies",
+        "img": "/blog/ar5/mt4-sniper.jpg",
+        "alt": "Dépôt minimum Quotex au Pakistan (Guide 2025) – Quotex Pakistan",
+        "publishedAt": "Nov 19 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Top 6 des stratégies de trading binaire OTC 1 minute sur Quotex",
+        "likes": "21",
+        "readTime": "2 min de lecture"
+      },
+      {
+        "slug": "quotex-live-real-market-open-time-pakistan",
+        "img": "/blog/ar6/Quotex Live-Real Market Open Time in Pakistan.png",
+        "alt": "Heure d’ouverture du marché réel Quotex au Pakistan — Guide complet (2026)",
+        "publishedAt": "Nov 24 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Heure d’ouverture du marché réel Quotex au Pakistan",
+        "likes": "8",
+        "readTime": "2 min de lecture"
+      },
+      {
+        "slug": "how-to-trade-on-order-black-with-100-accuracy-strategy",
+        "img": "/blog/ar7/how-to-trade-on-order-black-with-100-accuracy-strategy.png",
+        "alt": "Comment trader avec les Order Blocks avec une stratégie Price Action à 100 % de précision",
+        "publishedAt": "Nov 27 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Comment trader avec les Order Blocks avec une précision de 100 %",
+        "likes": "25",
+        "readTime": "3 min de lecture"
+      },
+      {
+        "slug": "how-to-withdraw-from-quotex-in-pakistan",
+        "img": "/blog/ar8/how-to-withdraw-from-quotex-in-pakistan.jpg",
+        "alt": "Comment retirer de l’argent de Quotex au Pakistan",
+        "publishedAt": "Nov 27 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Comment retirer de l’argent de Quotex au Pakistan",
+        "likes": "19",
+        "readTime": "2 min de lecture"
+      },
+      {
+        "slug": "quotex-withdrawal-problems-in-pakistan",
+        "img": "/blog/ar9/quotex-withdrawal-problems-in-pakistan.jpg",
+        "alt": "Problèmes de retrait Quotex au Pakistan – Comment résoudre les problèmes",
+        "publishedAt": "Dec 02 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Problèmes de retrait Quotex au Pakistan – Comment résoudre les problèmes",
+        "likes": "25",
+        "readTime": "2 min de lecture"
+      },
+      {
+        "slug": "quotex-pakistan-time-zone",
+        "img": "/blog/ar10/quotex-pakistan-time-zone.jpg",
+        "alt": "Fuseau horaire Quotex Pakistan (Guide 2025) : horaires du marché et meilleurs moments pour trader",
+        "publishedAt": "Dec 02 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Fuseau horaire Quotex Pakistan – Meilleurs horaires de trading",
+        "likes": "18",
+        "readTime": "2 min de lecture"
+      },
+      {
+        "slug": "quotex-account-verification-pending-pakistan",
+        "img": "/blog/ar11/quotex-account-verification-pending-pakistan.png",
+        "alt": "Vérification du compte Quotex en attente au Pakistan (Guide 2025) : causes, solutions et conseils pour une approbation rapide",
+        "publishedAt": "Dec 04 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Vérification du compte Quotex en attente au Pakistan",
+        "likes": "10",
+        "readTime": "1 min de lecture"
+      },
+      {
+        "slug": "quotex-deposit-problem-solution",
+        "img": "/blog/ar12/quotex-deposit-problem-solution.png",
+        "alt": "Solution aux problèmes de dépôt Quotex (2025) — Comment corriger rapidement les échecs de dépôt",
+        "publishedAt": "Dec 05 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Solution aux problèmes de dépôt Quotex",
+        "likes": "81",
+        "readTime": "2 min de lecture"
+      },
+      {
+        "slug": "90-deposit-bonus-promo-code",
+        "img": "/blog/ar14/90-deposit-bonus-promo-code.png",
+        "alt": "Code promo Quotex bonus de dépôt de 90 %",
+        "publishedAt": "Dec 06 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Code promo Quotex bonus de dépôt de 90 %",
+        "likes": "42",
+        "readTime": "3 min de lecture"
+      },
+      {
+        "slug": "is-quotex-banned-in-pakistan",
+        "img": "/blog/ar15/is-quotex-banned-in-pakistan.png",
+        "alt": "Quotex est-il interdit au Pakistan ?",
+        "publishedAt": "Dec 07 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Quotex est-il interdit au Pakistan ?",
+        "likes": "11",
+        "readTime": "4 min de lecture"
+      },
+      {
+        "slug": "70-deposit-welcome-bonus-promo-code",
+        "img": "/blog/ar16/70-deposit-welcome-bonus-promo-code.png",
+        "alt": "Code bonus de bienvenue de 70 %",
+        "publishedAt": "Dec 11 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Code bonus de bienvenue de 70 %",
+        "likes": "32",
+        "readTime": "3 min de lecture"
+      },
+      {
+        "slug": "quotex-withdrawal-charges",
+        "img": "/blog/ar17/quotex-withdrawal-charges.png",
+        "alt": "Frais de retrait Quotex",
+        "publishedAt": "Dec 14 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Frais de retrait Quotex",
+        "likes": "23",
+        "readTime": "2 min de lecture"
+      },
+      {
+        "slug": "quotex-xmas-deposit-bonus-promo-code",
+        "img": "/blog/ar18/quotex-xmas-deposit-bonus-promo-code.png",
+        "alt": "Code promo bonus de dépôt de Noël Quotex",
+        "publishedAt": "Dec 23 2025",
+        "publishedBy": "QX Profit King",
+        "title": "Code promo bonus de dépôt de Noël Quotex",
+        "likes": "131",
+        "readTime": "3 min de lecture"
+      }
+    ]
+  },
+  "promo": {
+    "title": "Code Promo Quotex - Code de Bonus 90% pour cette semaine",
+    "slug": "/quotex/promo-code",
+    "img": "/static/site/img/blog/ar14/90-deposit-bonus-promo-code.png",
+    "description": "Codes Promo Quotex – Bonus mis à jour aujourd'hui, Codes gratuits et Comment les utiliser (Guide 2026) Pakistan",
+    "keywords": "codes promo Quotex, bonus Quotex, bonus dépôt Quotex, coupon Quotex, signaux gratuits Quotex, promo Quotex Pakistan, codes promo QXBroker",
+    "faqs": [
+      {
+        "q": "Quel est le meilleur code promo Quotex actif ?",
+        "a": "Le meilleur code promo Quotex actuellement est QXMAS90, qui offre jusqu'à 90% de bonus sur dépôt. La disponibilité peut varier selon la région et les promotions."
+      },
+      {
+        "q": "Où puis-je trouver de nouveaux codes promo Quotex ?",
+        "a": "Vous pouvez trouver de nouveaux codes promo Quotex sur les pages officielles des affiliés, les newsletters du courtier, les événements spéciaux et notre page de blog mise à jour quotidiennement."
+      },
+      {
+        "q": "Est-il sûr d'utiliser les codes promo Quotex ?",
+        "a": "Oui, il est complètement sûr d'utiliser les codes promo officiels Quotex. Ils n'affectent pas les retraits ni les performances de trading."
+      },
+      {
+        "q": "Les bonus de dépôt affectent-ils les retraits ?",
+        "a": "Oui, si vous utilisez un bonus de dépôt, vous devez compléter le volume de trading requis avant de retirer les fonds."
+      }
+    ],
+    "main_platform": "<div class=\"main__platform-content\">\n                <h1 class=\"main__platform-title\">Codes Promo Quotex – Bonus mis à jour aujourd'hui, Codes promo</h1>\n                <div class=\"main__platform-subtitle\">Créez votre compte Quotex Pakistan et utilisez le code promo <span class=\"promocode\">QXMAS90</span> pour obtenir 90% de bonus sur le solde de votre compte.</div>\n\n                <div class=\"main__platform-buttons\">\n                    <a class=\"main__platform-button\" href=\"/go/quotex/\">Créer un compte gratuit</a>\n                    <div class=\"main__platform-help\">* Le dépôt minimum pour obtenir le bonus est de 20 USD</div>\n                </div>\n            </div>",
+    "main": "<div class=\"main__features-title\">Les codes promo Quotex offrent aux traders un bonus de bienvenue pour les premiers dépôts allant de 20% à 90%, selon le montant déposé.</div>\n        <div class=\"main__features-subtitle\">Ouvrez un nouveau <a href=\"/go/quotex/\">compte Quotex</a> et utilisez les derniers codes promo ci-dessous pour activer votre bonus de bienvenue :</div>\n\n        <div class=\"main_promocodes\">\n            <p> ❯❯❯❯ <span class=\"promocode\">QXMAS90</span>: 90% de bonus de bienvenue pour les dépôts supérieurs à 30 $ (valable jusqu'au 26 décembre 2025, fonctionne pour les nouveaux comptes)</p>\n            <p> ❯❯❯❯ WELCOME50: 50% de bonus de bienvenue pour les dépôts supérieurs à 50 $</p>\n            <p> ❯❯❯❯ DEPOSIT20: 20% de bonus de bienvenue pour les dépôts de 60 à 99 $</p>\n            <p> ❯❯❯❯ DEPOSIT25: 25% de bonus de bienvenue pour les dépôts de 100 à 149 $</p>\n            <p> ❯❯❯❯ DEPOSIT30: 30% de bonus de bienvenue pour les dépôts de 150 à 299 $</p>\n            <p> ❯❯❯❯ DEPOSIT35: 35% de bonus de bienvenue pour les dépôts de 300 $ ou plus</p>\n\n            <center><a class=\"main__platform-button\" style=\"margin-top:20px;\" href=\"/go/quotex/claim-bonus\">💰🎁 RÉCLAMEZ VOTRE BONUS MAINTENANT 💰🎁</a></center>\n        </div>\n\n        <div class=\"main__features-demo\">\n            <p>Si vous recherchez des codes promo Quotex fonctionnels, des bonus de dépôt et des offres spéciales, ce guide vous donne tout ce dont vous avez besoin. Quotex propose régulièrement des codes promotionnels permettant aux traders d'obtenir des bonus de dépôt de 30% à 100%, des avantages cashback et des récompenses saisonnières exclusives.\n\nVoici la liste la plus récente des codes promo Quotex, leur fonctionnement, comment les appliquer et les erreurs à éviter.</p>\n            <!-- Table of Contents -->\n    <h2>Table des matières</h2>\n    <ul>\n        <li><a href=\"#what-are-quotex-promo-codes\">Que sont les codes promo Quotex ?</a></li>\n        <li><a href=\"#latest-active-codes\">Derniers codes promo actifs Quotex (2025)</a></li>\n        <li><a href=\"#how-to-use\">Comment utiliser les codes promo Quotex ?</a></li>\n        <li><a href=\"#types-of-codes\">Types de codes promo Quotex</a></li>\n        <li><a href=\"#why-codes-not-working\">Pourquoi votre code promo pourrait ne pas fonctionner</a></li>\n        <li><a href=\"#tips\">Conseils pour maximiser les bonus Quotex</a></li>\n        <li><a href=\"#faqs\">FAQs</a></li>\n    </ul>\n            <section id=\"what-are-quotex-promo-codes\">\n        <h2>Que sont les codes promo Quotex ?</h2>\n        <p>\n            <strong>Les codes promo Quotex</strong> sont des coupons bonus spéciaux offrant aux traders de l'argent supplémentaire pour déposer, des transactions sans risque ou des signaux gratuits. Ces codes sont populaires auprès des débutants car ils permettent d'augmenter le solde de trading sans investir davantage d'argent.\n        </p>\n        <p>\n            Les codes promo sont mis à jour régulièrement et sont principalement publiés lors d'événements tels que les week-ends, les jours fériés ou les campagnes promotionnelles.\n        </p>\n    </section>\n            <section id=\"latest-active-codes\">\n        <h2>🔥 Derniers codes promo actifs Quotex (2025)</h2>\n\n        <table border=\"1\" cellpadding=\"10\" cellspacing=\"0\">\n            <thead>\n                <tr>\n                    <th>Code Promo</th>\n                    <th>Bonus</th>\n                    <th>Expiration</th>\n                </tr>\n            </thead>\n            <tbody>\n                <tr>\n                    <td><strong>QXMAS90</strong></td>\n                    <td>Bonus dépôt week-end 90%</td>\n                    <td>{% if is_xmas_ended %} Terminé {% else %} Actif {% endif %}</td>\n                </tr>\n                <tr>\n                    <td><strong>QXSUPER90</strong></td>\n                    <td>Bonus dépôt week-end 90%</td>\n                    <td>{% if is_super_ended %} Terminé {% else %} Actif {% endif %}</td>\n                </tr>\n                <tr>\n                    <td><strong>QXNICE80</strong></td>\n                    <td>Bonus dépôt week-end 80%</td>\n                    <td>{% if is_super_ended %} Terminé {% else %} Actif {% endif %}</td>\n                </tr>\n                <tr>\n                    <td><strong>QXCOOL70</strong></td>\n                    <td>Bonus dépôt week-end 70%</td>\n                    <td>{% if is_super_ended %} Terminé {% else %} Actif {% endif %}</td>\n                </tr>\n                <tr>\n                    <td><strong>QXSTARTWEEK90</strong></td>\n                    <td>Bonus rechargement hebdomadaire 90%</td>\n                    <td>Terminé</td>\n                </tr>\n                <tr>\n                    <td><strong>BONUS50PK</strong></td>\n                    <td>50% de bonus pour les traders du Pakistan</td>\n                    <td>Terminé</td>\n                </tr>\n                <tr>\n                    <td><strong>QXFREE20</strong></td>\n                    <td>Petit bonus dépôt 20%</td>\n                    <td>Terminé</td>\n                </tr>\n                <tr>\n                    <td><strong>RISKFREE10</strong></td>\n                    <td>10 transactions sans risque</td>\n                    <td>Actif</td>\n                </tr>\n            </tbody>\n        </table>\n\n        <p><em>Remarque : La disponibilité peut dépendre du pays et du type de compte.</em></p>\n    </section>\n\n    <hr>\n\n    <section id=\"how-to-use\">\n        <h2>Comment utiliser les codes promo Quotex ?</h2>\n        <p>Suivez les étapes ci-dessous pour appliquer un code promo Quotex :</p>\n        <ol>\n            <li>Connectez-vous à votre compte Quotex.</li>\n            <li>Cliquez sur le bouton “Déposer”.</li>\n            <li>Sélectionnez un mode de paiement.</li>\n            <li>Sur le côté droit, trouvez la case “Code Promo”.</li>\n            <li>Entrez votre code coupon (ex : <strong>QXMAS90</strong>).</li>\n            <li>Cliquez sur “Appliquer”.</li>\n        </ol>\n        <p>\n            Votre bonus sera ajouté instantanément à votre compte de trading après la validation du dépôt.\n        </p>\n    </section>\n\n    <hr>\n\n    <section id=\"types-of-codes\">\n        <h2>Types de codes promo Quotex</h2>\n\n        <h3>1. Codes bonus dépôt</h3>\n        <p>Ces codes augmentent votre montant de dépôt de 20 % à 90 %.</p>\n\n        <h3>2. Codes trade sans risque</h3>\n        <p>Ils vous permettent de récupérer vos pertes sur quelques transactions.</p>\n\n        <h3>3. Codes signaux gratuits</h3>\n        <p>Donne accès à des signaux de trading précis.</p>\n\n        <h3>4. Codes bonus spécifiques par pays</h3>\n        <p>Des codes comme <strong>BONUS50PK</strong> offrent des avantages supplémentaires aux utilisateurs du Pakistan.</p>\n    </section>\n\n    <hr>\n\n    <section id=\"why-codes-not-working\">\n        <h2>Pourquoi votre code promo pourrait ne pas fonctionner</h2>\n        <ul>\n            <li>Le code est expiré.</li>\n            <li>Votre pays n'est pas éligible.</li>\n            <li>Vous avez déjà utilisé le code.</li>\n            <li>Le montant de votre dépôt ne correspond pas aux exigences.</li>\n            <li>La promotion est temporairement indisponible.</li>\n        </ul>\n    </section>\n\n    <hr>\n\n    <section id=\"tips\">\n        <h2>Conseils pour maximiser les bonus Quotex</h2>\n        <ul>\n            <li>Utilisez toujours des codes avec 50–90% de bonus pour augmenter votre capital.</li>\n            <li>Évitez de retirer immédiatement – complétez d'abord le volume de trading.</li>\n            <li>Utilisez le bonus uniquement sur des stratégies à faible risque et haute précision.</li>\n            <li>Suivez les pages officielles pour les nouveaux codes.</li>\n        </ul>\n    </section>\n\n    <hr>\n\n    <!-- FAQ Section -->\n    <section id=\"faqs\">\n        <h2>Questions Fréquemment Posées (FAQs)</h2>\n\n        <h3>1. Quel est le meilleur code promo Quotex actif ?</h3>\n        <p>Le code promo actuel le plus efficace est <strong>QXMAS90</strong>, offrant un bonus de dépôt de 90 %.</p>\n\n        <h3>2. Le bonus est-il retirable ?</h3>\n        <p>Vous devez compléter le volume de trading requis avant de retirer.</p>\n\n        <h3>3. Les codes promo affectent-ils les retraits ?</h3>\n        <p>Non, les retraits fonctionnent normalement une fois les exigences de volume remplies.</p>\n\n        <h3>4. Ces codes sont-ils sûrs ?</h3>\n        <p>Oui ! Ces codes sont officiellement supportés et 100% sûrs.</p>\n    </section>\n        </div>"
+  },
+  "promo2": {
+    "title": "Code Promo Hebdomadaire Quotex - Code Bonus Hebdomadaire 90% pour aujourd'hui",
+    "slug": "/quotex/weekly-promo-code-bonus-today",
+    "img": "/static/site/img/blog/ar14/90-deposit-bonus-promo-code.png",
+    "description": "Code Promo Hebdomadaire Quotex - Code Bonus Hebdomadaire 90% pour aujourd'hui – Bonus mis à jour aujourd'hui, codes gratuits et comment les utiliser",
+    "keywords": "codes promo Quotex, bonus hebdomadaire, bonus Quotex, bonus dépôt Quotex, coupon Quotex, signaux gratuits Quotex, promo Quotex Pakistan, codes promo QXBroker",
+    "faqs": [
+      {
+        "q": "Quel est le meilleur code promo Quotex actif ?",
+        "a": "Le meilleur code promo Quotex actif est QXMAS90 qui offre jusqu'à 90% de bonus sur dépôt. La disponibilité peut varier selon la région et les promotions."
+      },
+      {
+        "q": "Où puis-je trouver de nouveaux codes promo Quotex ?",
+        "a": "Vous pouvez trouver de nouveaux codes promo Quotex sur les pages affiliées officielles, les newsletters du broker, les événements spéciaux et notre page de blog mise à jour quotidiennement."
+      },
+      {
+        "q": "Est-il sûr d'utiliser les codes promo Quotex ?",
+        "a": "Oui, il est totalement sûr d'utiliser les codes promo officiels Quotex. Ils n'affectent pas les retraits ni les performances de trading."
+      },
+      {
+        "q": "Les bonus de dépôt Quotex affectent-ils les retraits ?",
+        "a": "Oui, si vous utilisez un bonus de dépôt, vous devez compléter le volume de trading requis avant de retirer des fonds."
+      }
+    ],
+    "main_platform": "<div class=\"main__platform-content\">\n                <h1 class=\"main__platform-title\">Code Promo Hebdomadaire Quotex - Code Bonus Hebdomadaire 90% pour aujourd'hui</h1>\n                <div class=\"main__platform-subtitle\">Créez votre compte Quotex Pakistan et utilisez le code promo <span class=\"promocode\">QXSUPER90</span> pour obtenir 90% de bonus sur le solde de votre compte.</div>\n\n                <div class=\"main__platform-buttons\">\n                    <a class=\"main__platform-button\" href=\"/go/quotex/\">Créer un compte gratuit</a>\n                    <div class=\"main__platform-help\">* Le dépôt minimum pour obtenir le bonus est de 20 USD</div>\n                </div>\n            </div>",
+    "main": "<div class=\"main__features-title\">Les codes promo Quotex offrent aux traders un bonus de bienvenue/hebdomadaire pour les premiers dépôts allant de 20 % à 90 %, selon le montant que vous déposez.</div>\n        <div class=\"main__features-subtitle\">Ouvrez un nouveau <a href=\"/go/quotex/\">compte Quotex</a> et utilisez les derniers codes promo ci-dessous pour activer votre bonus de bienvenue :</div>\n\n        <div class=\"main_promocodes\">\n            <h2 class=\"center\">BONUS HEBDOMADAIRE - FIN PROCHAINE</h2>\n            <p>Les codes promo sont valables jusqu'à la fin de la semaine. Le nombre d'activations est limité. Ouvrez un nouveau <a href=\"/go/quotex/\">compte Quotex</a></p>\n            <p> 🔹 <span class=\"promocode\">QXMAS90</span> : Bonus hebdomadaire de 90 % pour les dépôts supérieurs à 30 $</p>\n            <p> 🔹 <span class=\"promocode\">QXSUPER90</span> : Bonus hebdomadaire de 90 % pour les dépôts supérieurs à 150 $</p>\n            <p> 🔹 <span class=\"promocode\">QXNICE80</span> : Bonus hebdomadaire de 80 % pour les dépôts supérieurs à 75 $</p>\n            <p> 🔹 <span class=\"promocode\">QXCOOL70</span> : Bonus hebdomadaire de 70 % pour les dépôts supérieurs à 25 $</p>\n            <p> 🔹 <span class=\"promocode\">QXSUPER90</span> : Bonus hebdomadaire de 90 % pour les dépôts supérieurs à 150 $</p>\n            <h2 class=\"center\">CODES PROMO/BONUS DE BIENVENUE QUOTEX</h2>\n            <p> ❯❯❯❯ WELCOME70 : Bonus de bienvenue de 70 % pour les dépôts supérieurs à 30 $</p>\n            <p> ❯❯❯❯ WELCOME50 : Bonus de bienvenue de 50 % pour les dépôts supérieurs à 50 $</p>\n            <p> ❯❯❯❯ DEPOSIT20 : Bonus de bienvenue de 20 % pour les dépôts de 60 à 99 $</p>\n            <p> ❯❯❯❯ DEPOSIT25 : Bonus de bienvenue de 25 % pour les dépôts de 100 à 149 $</p>\n            <p> ❯❯❯❯ DEPOSIT30 : Bonus de bienvenue de 30 % pour les dépôts de 150 à 299 $</p>\n            <p> ❯❯❯❯ DEPOSIT35 : Bonus de bienvenue de 35 % pour les dépôts de 300 $ ou plus</p>\n\n            <center><a class=\"main__platform-button\" style=\"margin-top:20px;\" href=\"/go/quotex/claim-bonus\">💰🎁 RÉCLAMEZ VOTRE BONUS MAINTENANT 💰🎁</a></center>\n        </div>\n\n        <div class=\"main__features-demo\">\n            <p>Si vous recherchez des codes promo Quotex fonctionnels, des bonus de dépôt et des offres spéciales, ce guide vous donne tout ce dont vous avez besoin. Quotex propose régulièrement des codes promotionnels permettant aux traders d'obtenir des bonus de dépôt de 30 % à 100 %, des remises en cashback et des récompenses saisonnières exclusives.\n\nCi-dessus se trouve la liste la plus récente des codes promo Quotex, comment ils fonctionnent, comment les appliquer et les erreurs à éviter.</p>\n            <!-- Table of Contents -->\n    <h2>Table des matières</h2>\n    <ul>\n        <li><a href=\"#what-are-quotex-promo-codes\">Que sont les codes promo Quotex ?</a></li>\n        <li><a href=\"#latest-active-codes\">Derniers codes promo actifs Quotex (2025)</a></li>\n        <li><a href=\"#how-to-use\">Comment utiliser les codes promo Quotex ?</a></li>\n        <li><a href=\"#types-of-codes\">Types de codes promo Quotex</a></li>\n        <li><a href=\"#why-codes-not-working\">Pourquoi votre code promo pourrait ne pas fonctionner</a></li>\n        <li><a href=\"#tips\">Conseils pour maximiser les bonus Quotex</a></li>\n        <li><a href=\"#faqs\">FAQ</a></li>\n    </ul>\n            <section id=\"what-are-quotex-promo-codes\">\n        <h2>Que sont les codes promo Quotex ?</h2>\n        <p>\n            <strong>Les codes promo Quotex</strong> sont des coupons bonus spéciaux qui offrent aux traders de l'argent supplémentaire sur dépôt, des trades sans risque ou des signaux gratuits. Ces codes sont populaires parmi les débutants car ils aident à augmenter le solde de trading sans investir plus d'argent.\n        </p>\n        <p>\n            Les codes promo sont mis à jour régulièrement et sont généralement publiés lors d'événements comme les week-ends, les jours fériés ou les campagnes promotionnelles.\n        </p>\n    </section>"
+  },
+  "articles": [
+    {
+      "slug": "how-to-make-quotex-account-in-pakistan",
+      "title": "Comment créer un compte Quotex au Pakistan",
+      "img": "/static/site/img/blog/how-to-make-quotex-account-in-pakistan.png",
+      "meta": {
+        "description": "Créez un compte sur le site officiel de Quotex Pakistan pour la plateforme intelligente de trading d’investissement. Inscrivez-vous et obtenez un compte démo de 10 000 USD pour vous entraîner. Rejoignez-nous !",
+        "keywords": "comment créer un compte quotex au pakistan, quotex pakistan, compte quotex pakistan, inscription quotex pakistan, enregistrement quotex pakistan, trading quotex pakistan, site officiel quotex pakistan, ouverture de compte quotex pakistan, courtier quotex pakistan, application quotex pakistan, connexion quotex pakistan, compte démo quotex pakistan, compte réel quotex pakistan, guide quotex pakistan, application de trading quotex pakistan, quotex est-il légal au pakistan, dépôt minimum quotex pakistan, retrait quotex pakistan, bonus quotex pakistan",
+        "datePublished": "2025-10-22",
+        "faqs": [
+          {
+            "q": "Comment créer un compte Quotex ?",
+            "a": "Pour créer un compte Quotex, visitez le site officiel de Quotex, cliquez sur le bouton Inscription, saisissez votre adresse e-mail, choisissez un mot de passe, sélectionnez la devise de votre compte et confirmez l’inscription."
+          },
+          {
+            "q": "La création d’un compte Quotex est-elle gratuite ?",
+            "a": "Oui, la création d’un compte Quotex est entièrement gratuite. Il n’y a aucun frais d’inscription ni de maintenance."
+          },
+          {
+            "q": "Puis-je ouvrir un compte Quotex depuis mon téléphone mobile ?",
+            "a": "Oui, vous pouvez créer un compte Quotex depuis votre téléphone mobile via le site web ou en téléchargeant l’application officielle Quotex pour Android."
+          },
+          {
+            "q": "Ai-je besoin de documents pour créer un compte Quotex ?",
+            "a": "Aucun document n’est requis lors de l’inscription. Toutefois, des documents de vérification d’identité peuvent être demandés ultérieurement pour les retraits."
+          },
+          {
+            "q": "Puis-je créer un compte Quotex sans vérification de l’e-mail ?",
+            "a": "Non, la vérification de l’e-mail est obligatoire pour activer votre compte Quotex et sécuriser votre accès au trading."
+          },
+          {
+            "q": "Combien de temps faut-il pour ouvrir un compte Quotex ?",
+            "a": "L’ouverture d’un compte Quotex prend moins de 2 minutes si vous disposez d’une adresse e-mail valide."
+          },
+          {
+            "q": "Puis-je créer plusieurs comptes Quotex ?",
+            "a": "Non, Quotex autorise un seul compte par utilisateur. La création de plusieurs comptes peut entraîner une suspension."
+          },
+          {
+            "q": "Puis-je utiliser un compte démo après avoir créé un compte Quotex ?",
+            "a": "Oui, après l’inscription, Quotex fournit un compte démo gratuit avec des fonds virtuels pour s’entraîner au trading sans risque."
+          }
+        ]
+      },
+      "publishedAt": "Oct 22 2025",
+      "pubBy": "QXBroker Pakistan",
+      "likes": "12",
+      "readTime": "1 min read",
+      "section_1": "<h1>Comment créer un compte Quotex au Pakistan</h1>",
+      "signal": "REJOIGNEZ LE CANAL <span class=\"premium\">VIP PREMIUM DE SIGNAUX</span> GRATUITEMENT AUJOURD’HUI SEULEMENT",
+      "section_2": "<div>\n                                <h2>Créer un compte de trading avec Quotex Pakistan – Étape par étape</h2>\n                                <p><strong>Quotex Pakistan</strong> est l’une des plateformes de trading en ligne à la croissance la plus rapide, permettant aux traders pakistanais de gagner de l’argent grâce aux options numériques, au forex et au trading de crypto-monnaies. Dans ce guide, nous expliquons comment créer votre compte Quotex au Pakistan, effectuer des dépôts et retraits sécurisés, et commencer à trader en toute sécurité avec un réel potentiel de profit.</h3>\n\n                                <h3>Qu’est-ce que Quotex et comment cela fonctionne au Pakistan</h3>\n                                <p>\n                                    Quotex est une plateforme de trading en ligne qui permet aux utilisateurs de gagner de l’argent en prédisant les mouvements de prix de divers actifs financiers tels que les devises (forex), les crypto-monnaies, les matières premières et les indices boursiers. La plateforme est conçue pour les débutants et propose à la fois un <a href=\"/quotex/demo/\"><strong>compte démo</strong></a> pour s’entraîner et un <a href=\"/quotex/real/\"><strong>compte réel</strong></a> pour le trading en direct.\n\nAu Pakistan, Quotex opère à l’international et offre aux traders locaux un accès aux marchés mondiaux sans configuration complexe. Vous pouvez facilement vous inscrire avec votre adresse e-mail, commencer à vous entraîner avec un solde démo gratuit, puis déposer des fonds réels via des méthodes de paiement populaires telles que <strong>JazzCash, EasyPaisa, USDT (Tether) ou Binance Pay</strong>.\n\nL’interface web de Quotex fonctionne parfaitement sur mobile et ordinateur, ce qui permet de trader depuis n’importe où. Elle fournit également des indicateurs intégrés, des graphiques en temps réel et des signaux de marché pour aider les traders à prendre de meilleures décisions.\n                                </p>\n                                <ul>\n                                    <li><strong>Dépôt minimum :</strong> 10 $</li>\n                                    <li><strong>Retrait minimum :</strong> 10 $</li>\n                                </ul>\n                                <p>Commencer avec <strong>Quotex Pakistan</strong> est très simple et adapté aux débutants. Aucune expérience préalable en trading n’est requise pour ouvrir un compte. Il suffit de suivre ces étapes faciles pour démarrer votre parcours dans le trading en ligne :</p>\n                                <h2>Créer un compte Quotex Pakistan en suivant le guide ci-dessous :</h2>\n                                <ul>\n                                    <li>Étape 1 : Visiter le site officiel de Quotex Pakistan</li>\n                                    <li>Étape 2 : Cliquer sur « Inscription »</li>\n                                    <li>Étape 3 : Renseigner vos informations</li>\n                                    <li>Étape 4 : Vérifier votre e-mail</li>\n                                    <li>Étape 5 : Vérifier votre identité (KYC)</li>\n                                </ul>\n                                <h3>Étape 1 : Visiter le site officiel de Quotex Pakistan</h3>\n                                    <p>Rendez-vous sur le site officiel : <a href=\"/go/quotex\">https://qxbroker.com ↗</a>.</p>\n                                <p>Assurez-vous que l’adresse du site commence par https:// pour des raisons de sécurité et se termine par .com ou .trade afin d’éviter les sites frauduleux, comme illustré dans les images ci-dessous du site officiel de Quotex Pakistan.</p>\n                                <img src=\"/static/site/img/blog/quotex-pakistan-official-website.png\" style=\"max-width:100%; height:auto;\">\n                                <img src=\"/static/site/img/blog/quotex-pakistan-official-website2.png\" style=\"max-width:100%; height:auto;\">\n                                <br>\n\n                                <h3>Étape 2 : Cliquer sur « Inscription »</h3>\n                                <p>Une fois la page ouverte, cliquez sur le bouton <a href=\"/quotex/sign-up/\"><strong>Inscription</strong></a> ou Démarrer le trading. Un formulaire d’inscription apparaîtra vous demandant votre e-mail, mot de passe, pays et devise préférée.</p>\n                                <h3>Étape 3 : Renseigner vos informations</h3>\n                                <p>Saisissez votre adresse e-mail valide, créez un mot de passe sécurisé et sélectionnez votre devise de trading (la plupart des traders au Pakistan choisissent l’USD).\n                                    Acceptez les conditions générales, puis cliquez sur <a href=\"/quotex/sign-up/\">S’inscrire</a>.</p>\n                                <img src=\"/static/site/img/blog/quotex-pakistan-official-account-1.png\" style=\"max-width:100%; height:auto;\">\n                                <br>\n                                <h3>Étape 4 : Vérifier votre e-mail</h3>\n                                <p>Vérifiez votre boîte de réception pour trouver un <strong>e-mail de vérification de Quotex</strong> ou cliquez sur renvoyer la vérification. Cliquez sur le lien de confirmation pour activer votre compte.</p>\n                                <img src=\"/static/site/img/blog/quotex-pakistan-official-account-2.png\" style=\"max-width:100%; height:auto;\">\n                                <br>\n                                <h3>Étape 5 : Vérifier votre identité (KYC)</h3>\n                                <p>Pour sécuriser votre compte et activer les retraits, vous devrez vérifier votre identité en téléversant votre CNIC ou carte d’identité. La vérification est généralement effectuée en moins de 2 minutes.</p>\n                                <img src=\"/static/site/img/blog/quotex-pakistan-official-account-4.png\" style=\"max-width:100%; height:auto;\">\n                                <br>\n                                <h4>Conclusion</h4>\n                                <p>Quotex Pakistan offre une excellente opportunité à toute personne souhaitant apprendre et gagner de l’argent grâce au trading en ligne. Son processus d’inscription simple, son compte démo gratuit et ses options de dépôt flexibles en font l’une des plateformes les plus adaptées aux débutants pour les traders pakistanais.</p>\n                                <p>Si vous débutez, prenez le temps de comprendre les tendances du marché, utilisez le compte démo pour renforcer votre confiance et gérez toujours vos risques de manière responsable. Avec de la constance, de l’apprentissage et de la discipline, Quotex Pakistan peut devenir un outil puissant pour atteindre vos objectifs financiers grâce au trading intelligent en ligne.</p>\n                            <br>\n                            </div>"
+    },
+    {
+      "slug": "how-to-verify-quotex-account-in-pakistan",
+      "title": "Comment vérifier un compte Quotex au Pakistan ? (Guide étape par étape)",
+      "img": "/static/site/img/blog/how-to-verify-quotex-account-in-pakistan.webp",
+      "meta": {
+        "description": "Comment vérifier un compte Quotex au Pakistan ? (Guide étape par étape) Site officiel Quotex Pakistan pour la plateforme de trading intelligent. Inscrivez-vous et obtenez un compte démo de 10 000 USD pour vous entraîner. Rejoignez dès maintenant !",
+        "keywords": "comment vérifier un compte quotex au pakistan, vérification de compte quotex pakistan, processus de vérification quotex pakistan, vérification d'identité quotex pakistan, quotex kyc pakistan, guide quotex pakistan, approbation de compte quotex pakistan, compte vérifié quotex pakistan, vérification étape par étape quotex, documents de vérification quotex pakistan, quotex légal au pakistan, étapes de vérification quotex, vérification compte réel quotex pakistan, vérification connexion quotex pakistan, configuration compte quotex pakistan",
+        "datePublished": "2025-10-26",
+        "faqs": [
+          {
+            "q": "Comment vérifier un compte Quotex au Pakistan ?",
+            "a": "Pour vérifier votre compte Quotex au Pakistan, connectez-vous et allez dans 'Profil' > 'Vérification'. Téléchargez une pièce d'identité valide délivrée par le gouvernement (comme CNIC ou passeport) et une facture récente ou un relevé bancaire comme preuve d'adresse. La vérification prend généralement 24 à 72 heures."
+          },
+          {
+            "q": "Quels documents sont nécessaires pour vérifier Quotex au Pakistan ?",
+            "a": "Vous avez besoin d'une pièce d'identité valide délivrée par le gouvernement (CNIC, passeport ou permis de conduire) et d'une preuve d'adresse (facture, relevé bancaire ou document officiel de moins de 3 mois)."
+          },
+          {
+            "q": "Combien de temps prend la vérification Quotex au Pakistan ?",
+            "a": "La vérification prend généralement 24 à 72 heures. Vous recevrez un e-mail de confirmation une fois votre compte vérifié avec succès."
+          },
+          {
+            "q": "Puis-je déposer et trader avant la vérification ?",
+            "a": "Oui, vous pouvez déposer et commencer à trader sur Quotex avant la vérification, mais le retrait des fonds n'est autorisé qu'après la vérification complète de votre compte."
+          },
+          {
+            "q": "Pourquoi la vérification Quotex est-elle nécessaire ?",
+            "a": "La vérification du compte est nécessaire pour assurer la conformité aux réglementations anti-blanchiment, protéger votre compte et permettre des retraits sécurisés."
+          }
+        ]
+      },
+      "publishedAt": "Oct 26 2025",
+      "pubBy": "QXBroker Pakistan",
+      "likes": "12",
+      "readTime": "2 min read",
+      "section_1": "<h1>Comment vérifier un compte Quotex au Pakistan ? (Guide étape par étape)</h1>",
+      "signal": "REJOIGNEZ AUJOURD'HUI GRATUITEMENT LE CANAL <span class=\"premium\">PREMIUM VIP SIGNALS</span>",
+      "section_2": "<div>\n<p>Si vous êtes un trader pakistanais utilisant Quotex pour la première fois, la <a href=\"/go/quotex\"><strong>vérification du compte</strong></a> est une étape cruciale pour assurer des dépôts, trades et retraits fluides. Dans ce guide complet, vous apprendrez comment vérifier un compte Quotex au Pakistan sans KYC vidéo selfie — en utilisant uniquement des documents d'identité pakistanais émis par le gouvernement.</p>\n<p>Que vous soyez débutant ou déjà trader, ce guide vous aidera à éviter les erreurs de vérification et à faire approuver votre compte plus rapidement.</p>\n<h2>Pourquoi la vérification du compte Quotex est-elle nécessaire au Pakistan ?</h2>\n<p>La vérification de votre compte Quotex offre :</p>\n<ul>\n<li>✅ Retraits sûrs vers les portefeuilles / banques pakistanaises</li>\n<li>✅ Preuve d'identité et protection contre la fraude</li>\n<li>✅ Limites de dépôt et de retrait plus élevées</li>\n<li>✅ Confiance et crédibilité de votre compte de trading</li>\n</ul>\n<p>Quotex accepte plusieurs documents pakistanais et le processus prend moins de 2 minutes si les documents sont soumis correctement.</p>\n<h2>Documents acceptés pour la vérification Quotex au Pakistan</h2>\n<p>Vous pouvez vérifier votre <a href=\"/go/quotex\"><strong>compte Quotex au Pakistan</strong></a> avec l'un des documents suivants :</p>\n<ul>\n<li>CNIC – Carte nationale d'identité informatisée</li>\n<li>NICOP (Carte nationale pour les Pakistanais résidant à l’étranger)</li>\n<li>Passeport pakistanais</li>\n<li>Permis de séjour</li>\n<li>Permis de conduire (Pakistan)</li>\n</ul>\n<p><strong>Aucune vérification vidéo selfie n’est requise pour les utilisateurs pakistanais.</strong></p>\n<p>Il suffit de télécharger les faces avant et arrière de votre document d'identité (si applicable).</p>\n<h3>Liste de contrôle avant la vérification du compte Quotex</h3>\n<p>Avant de commencer le processus de vérification, complétez les étapes suivantes pour éviter le rejet :</p>\n<h4>Vérifiez votre adresse e-mail</h4>\n<p>Allez dans votre boîte de réception et confirmez l'e-mail envoyé par Quotex.</p>\n<h4>Mettre à jour correctement les informations personnelles</h4>\n<p>Dans votre compte Quotex, sous <a href=\"/go/quotex\"><strong>paramètres</strong></a> (onglet Compte), remplissez exactement comme indiqué sur votre pièce d'identité :</p>\n<ul>\n<li>Prénom</li>\n<li>Nom de famille</li>\n<li>Date de naissance</li>\n<li>Adresse complète</li>\n</ul>\n<img src=\"/static/site/img/blog/verify-quotex-account-in-pakistan-1.png\" style=\"width:50%; height:auto;\">\n<br>\n<p><strong>Astuce : si l'orthographe ou la date de naissance ne correspond pas à votre CNIC ou passeport, la vérification sera refusée.</strong></p>\n<h2>Comment vérifier un compte Quotex au Pakistan – Étape par étape</h2>\n<p>Suivez ce processus simple pour <a href=\"/go/quotex\"><strong>compléter la vérification</strong></a> en 2 minutes :</p>\n<h3>Étape 1 : Aller à la section Vérification des documents</h3>\n<ul>\n<li>Connectez-vous à votre compte Quotex</li>\n<li>Onglet Compte → Vérification des documents</li>\n<li>Cliquez sur Télécharger les documents</li>\n</ul>\n<img src=\"/static/site/img/blog/verify-quotex-account-in-pakistan-2.png\" style=\"max-width:100%; height:auto;\">\n<br>\n<p>❗ Si vous voyez l'erreur \"URL inconnue\"… Ne paniquez pas — cela arrive parfois. Cliquez simplement sur <strong>Réessayer</strong> et la page se rechargera.</p>\n<br>\n<img src=\"/static/site/img/blog/verify-quotex-account-in-pakistan-3.png\" style=\"max-width:100%; height:auto;\">\n<br>\n<h3>Étape 2 : Sélectionner le type de document et le pays</h3>\n<p>Vous verrez la page : \"Sélectionnez le type et le pays émetteur de votre document d'identité\"</p>\n<ul>\n<li>Choisissez votre document (CNIC, NICOP, Passeport, Permis de séjour, Permis de conduire)</li>\n<li>Sélectionnez le Pakistan comme pays émetteur</li>\n<li>Cliquez sur Continuer</li>\n</ul>\n<img src=\"/static/site/img/blog/verify-quotex-account-in-pakistan-4.png\" style=\"max-width:100%; height:auto;\">\n<br>\n<h3>Étape 3 : Télécharger vos documents</h3>\n<ul>\n<li>Téléchargez le côté avant (et arrière si nécessaire)</li>\n<li>Assurez-vous que l'image est claire (pas de captures d’écran, flou, reflet ou bord coupé)</li>\n<li>Cliquez sur Continuer</li>\n</ul>\n<img src=\"/static/site/img/blog/verify-quotex-account-in-pakistan-5.png\" style=\"max-width:100%; height:auto;\">\n<img src=\"/static/site/img/blog/verify-quotex-account-in-pakistan-6.png\" style=\"max-width:100%; height:auto;\">\n<img src=\"/static/site/img/blog/verify-quotex-account-in-pakistan-7.png\" style=\"max-width:100%; height:auto;\">\n<h3>Étape 4 : Vérification automatique (1 minute seulement !)</h3>\n<p>Quotex examinera automatiquement votre document en 60 secondes.</p>\n<p><strong>Si valide :</strong></p>\n<p> ✅ Le statut de votre compte affichera Vérifié</p>\n<p><strong>Si refusé :</strong></p>\n<p>❌ Téléchargez à nouveau avec une photo plus claire ou des informations correctes</p>\n<img src=\"/static/site/img/blog/verify-quotex-account-in-pakistan-8.png\" style=\"max-width:100%; height:auto;\">\n<h4>Pourquoi la vérification Quotex est refusée au Pakistan (Évitez ces erreurs)</h4>\n<p>Voici les principales raisons de refus des comptes pakistanais :</p>\n<img src=\"/static/site/img/blog/verify-quotex-account-in-pakistan-9.png\" style=\"max-width:100%; height:auto;\">\n<h5>Combien de temps prend la vérification Quotex au Pakistan ?</h5>\n<p>Vérification e-mail → instantanée</p>\n<p>Soumission des documents → 1–2 minutes</p>\n<p>Approbation finale → généralement 1–10 minutes</p>\n<p>La plupart des utilisateurs pakistanais reçoivent l'approbation en 1 minute si les documents sont clairs.</p>\n<h4>La vérification est-elle sûre pour les utilisateurs pakistanais ?</h4>\n<p>Oui. Quotex est une plateforme agréée et vos documents personnels sont cryptés. La vérification est uniquement requise pour l'authenticité du compte et les retraits sécurisés.</p>\n<h5>Conclusion : La manière la plus rapide de vérifier un compte Quotex au Pakistan</h5>\n<p>Pour <a href=\"/go/quotex\"><strong>vérifier votre compte Quotex</strong></a> sans problème :</p>\n<ul>\n<li>Vérifiez votre e-mail</li>\n<li>Ajoutez des informations personnelles correctes</li>\n<li>Téléchargez un document d'identité pakistanais valide</li>\n<li>Pas de selfie vidéo requis</li>\n<li>Approbation en 60 secondes</li>\n</ul>\n<p>Une fois vérifié, vous pouvez facilement déposer et retirer vos profits de trading via les méthodes pakistanaises.</p>\n<section id=\"faqs\" aria-labelledby=\"faqs-heading\">\n<h2 id=\"faqs-heading\">FAQ — Vérification du compte Quotex au Pakistan</h2>\n<div class=\"faq\">\n<h3>1. Quel document est le meilleur pour vérifier mon compte Quotex au Pakistan ?</h3>\n<p>Les documents les plus rapides et les plus couramment acceptés sont le <strong>CNIC</strong> ou le <strong>passeport pakistanais</strong>. NICOP, permis de conduire et permis de séjour sont également acceptés.</p>\n</div>\n<div class=\"faq\">\n<h3>2. Ai-je besoin d'une vidéo selfie (KYC vidéo) pour vérifier mon compte ?</h3>\n<p>Non. Pour les utilisateurs pakistanais, la vérification Quotex <strong>ne nécessite pas de selfie vidéo</strong>. Il suffit de télécharger une photo claire d'un document d'identité accepté.</p>\n</div>\n<div class=\"faq\">\n<h3>3. Puis-je utiliser le CNIC ou le passeport d’un membre de ma famille ?</h3>\n<p>Non. Vous devez utiliser votre propre document d'identité délivré par le gouvernement. L'envoi du document d'une autre personne entraînera un rejet et peut violer les conditions de Quotex.</p>\n</div>\n<div class=\"faq\">\n<h3>4. Que faire si j’obtiens une erreur \"URL inconnue\" lors du téléchargement ?</h3>\n<p>Si vous voyez l'erreur \"URL inconnue\", cliquez sur <strong>\"Réessayer\"</strong>. La boîte de dialogue de téléchargement devrait se recharger et afficher l'option <em>\"Sélectionnez le type et le pays émetteur de votre document d'identité\"</em>. Sélectionnez ensuite le type de document, le Pakistan comme pays émetteur et continuez.</p>\n</div>\n<div class=\"faq\">\n<h3>5. Combien de temps prend la vérification Quotex au Pakistan ?</h3>\n<p>Après le téléchargement de documents clairs et corrects, la vérification automatique est généralement terminée en <strong>environ 1 minute</strong>. Dans certains cas, l'approbation finale peut prendre quelques minutes si une révision manuelle est nécessaire.</p>\n</div>\n<div class=\"faq\">\n<h3>6. Quelles informations personnelles doivent correspondre au document d'identité ?</h3>\n<p>Votre <strong>prénom, nom de famille, date de naissance</strong> et <strong>adresse</strong> dans l'onglet Compte doivent correspondre exactement aux informations sur votre document. Les erreurs d'orthographe ou de date de naissance sont des causes fréquentes de rejet.</p>\n</div>\n<div class=\"faq\">\n<h3>7. Quels documents pakistanais sont acceptés pour la vérification ?</h3>\n<p>Documents acceptés : <strong>CNIC, NICOP (pour les Pakistanais à l’étranger), passeport pakistanais, permis de séjour</strong> et <strong>permis de conduire</strong>. Téléchargez le recto (et le verso si demandé) clairement.</p>\n</div>\n<div class=\"faq\">\n<h3>8. La vérification est-elle sûre et nécessaire pour les retraits ?</h3>\n<p>Oui. La vérification sécurise votre compte et est requise pour effectuer des retraits et augmenter les limites du compte. Quotex utilise le cryptage et des procédures sécurisées pour protéger vos données personnelles.</p>\n</div>\n</section>\n<br>\n</div>"
+    },
+    {
+      "slug": "quotex-minimum-deposit-in-pakistan-2025",
+      "title": "Dépôt minimum Quotex au Pakistan (Guide 2025)",
+      "img": "/static/site/img/blog/ar3/quotex-minimum-deposit-in-pakistan.png",
+      "meta": {
+        "description": "Découvrez le dépôt minimum Quotex au Pakistan, y compris le montant officiel du dépôt, la conversion en PKR, les méthodes de paiement, les avertissements légaux de la SECP et des conseils pour débutants avant de déposer.",
+        "keywords": "dépôt minimum quotex pakistan, dépôt quotex, quotex pakistan, courtier quotex, trading quotex, compte quotex",
+        "datePublished": "2025-11-09",
+        "faqs": [
+          {
+            "q": "Quel est le dépôt minimum Quotex au Pakistan ?",
+            "a": "Le dépôt minimum officiel de Quotex est de 10 $, ce qui équivaut à environ 3 000 à 5 000 PKR selon le taux de change et la méthode de paiement."
+          },
+          {
+            "q": "Puis-je déposer moins de 10 $ sur Quotex ?",
+            "a": "Non, 10 $ est le montant minimum de dépôt fixé par Quotex pour les comptes de trading en réel."
+          },
+          {
+            "q": "Y a-t-il des frais de dépôt sur Quotex ?",
+            "a": "Quotex ne facture pas de frais de dépôt, mais votre prestataire de paiement peut appliquer des frais de conversion de devises ou de transaction."
+          },
+          {
+            "q": "Quotex est-il légal au Pakistan ?",
+            "a": "Non, Quotex n’est pas autorisé par la SECP et fonctionne comme une plateforme de trading offshore sans réglementation pakistanaise."
+          },
+          {
+            "q": "Quels moyens de paiement puis-je utiliser pour déposer au Pakistan ?",
+            "a": "Les utilisateurs pakistanais peuvent déposer via des portefeuilles électroniques, des cryptomonnaies et des cartes. Le dépôt minimum peut varier légèrement selon la méthode."
+          }
+        ]
+      },
+      "publishedAt": "Nov 9 2025",
+      "pubBy": "QXBroker Pakistan",
+      "likes": "32",
+      "readTime": "2 min de lecture",
+      "section_1": "<h1>Dépôt minimum Quotex au Pakistan (Guide 2025)</h1>\n                            <p>Si vous souhaitez commencer à trader sur <strong>Quotex au Pakistan</strong>, vous vous demandez peut-être quel est le montant du <strong>dépôt minimum Quotex au Pakistan</strong>. Dans ce guide complet, nous allons examiner les exigences de dépôt, les méthodes acceptées, les équivalents en monnaie locale et les principales considérations juridiques avant d’investir votre argent.</p>",
+      "signal": "REJOIGNEZ LE CANAL <span class=\"premium\">SIGNALS VIP PREMIUM</span> GRATUITEMENT AUJOURD’HUI SEULEMENT",
+      "section_2": "<div>\n                                    <section>\n                                        <h2>Quel est le dépôt minimum pour Quotex au Pakistan ?</h2>\n                                        <img src=\"https://www.binaryoptions.com/wp-content/uploads/Quotex-deposit-amount.png\"\n                                             alt=\"Dépôt minimum Quotex au Pakistan (Guide 2025) - Quotex Pakistan\" style=\"width:100%; height:auto;\">\n\n                                        <br>\n                                        <p>Le <a href=\"/go/quotex\"><strong>dépôt minimum Quotex</strong></a> officiel pour un compte de trading en réel est de <strong>10 $ US</strong>. Converti en roupies pakistanaises (PKR), cela représente environ <strong>3 000 à 5 000 PKR</strong>, selon le taux de change et la méthode de paiement.</p>\n\n                                        <h3>Variations locales</h3>\n                                        <ul>\n                                            <li>Certaines plateformes indiquent des dépôts à partir de <strong>2 800 PKR</strong> via des portefeuilles électroniques.</li>\n                                            <li>D’autres l’affichent autour de <strong>8 000 PKR</strong> selon les paiements par carte ou bancaires.</li>\n                                        </ul>\n                                        <p>Ces variations existent en raison des différentes méthodes de paiement, des taux de conversion et des conditions de la plateforme.</p>\n                                    </section>\n\n                                    <section>\n                                        <h2>Comment déposer sur Quotex au Pakistan</h2>\n                                        <img src=\"https://www.binaryoptions.com/wp-content/uploads/Quotex-demo-account-2.png\"\n                                             alt=\"Comment déposer sur Quotex Pakistan\" style=\"width:100%; height:auto;\">\n                                        <br>\n                                        <h3>Procédure étape par étape</h3>\n                                        <ol>\n                                            <li>Inscrivez-vous et vérifiez votre <a href=\"/go/quotex\">compte Quotex</a>.</li>\n                                            <li>Sélectionnez un moyen de paiement accepté au Pakistan (portefeuilles électroniques, cryptomonnaies, cartes).</li>\n                                            <li>Choisissez votre devise (USD ou équivalent PKR).</li>\n                                            <li>Déposez au moins le montant minimum requis.</li>\n                                            <li>Commencez à trader prudemment après avoir lu toutes les conditions.</li>\n                                        </ol>\n\n                                        <p><strong>Astuce :</strong> Même si la plateforme affiche les montants en USD, votre compte sera débité en PKR selon le taux de change du prestataire de paiement.</p>\n                                    </section>\n\n                                    <section>\n                                        <h2>Statut légal et avertissement de la SECP</h2>\n                                        <img src=\"https://s.cafebazaar.ir/images/upload/screenshot/io.quotex-fb20f6b5-e248-4d62-9e4f-91ebbdd610ed.jpeg\"\n                                             alt=\"Avertissement Quotex Pakistan\" style=\"width:100%; height:auto;\"><br>\n                                        <p>La <a href=\"https://www.secp.gov.pk\" target=\"_blank\">Securities and Exchange Commission of Pakistan (SECP)</a> a officiellement averti le public que les plateformes offshore comme Quotex sont <strong>non autorisées</strong> et opèrent sans réglementation locale.</p>\n\n                                        <blockquote>\n                                            \"La SECP met en garde les investisseurs contre les plateformes de trading et d’investissement offshore illégales qui ne sont pas enregistrées au Pakistan.\" — Communiqué de presse de la SECP\n                                        </blockquote>\n\n                                        <p>Cela signifie que les traders ne bénéficient d’aucune protection juridique locale en cas de problèmes de retrait ou de perte de fonds due à une fraude.</p>\n                                    </section>\n\n                                    <section>\n                                        <h2>Avantages et inconvénients du dépôt sur Quotex</h2>\n                                        <h3>✅ Avantages</h3>\n                                        <ul>\n                                            <li>Dépôt minimum faible (10 USD ou 3 000–5 000 PKR)</li>\n                                            <li>Inscription simple et interface facile à utiliser</li>\n                                            <li>Compte démo disponible pour s’entraîner</li>\n                                        </ul>\n\n                                        <h3>❌ Inconvénients</h3>\n                                        <ul>\n                                            <li>Non réglementé au Pakistan</li>\n                                            <li>Signalements de retards de retrait</li>\n                                            <li>Le trading d’options binaires est à haut risque</li>\n                                            <li>Des frais de conversion de devises peuvent s’appliquer</li>\n                                        </ul>\n                                    </section>\n\n                                    <section>\n                                        <h2>Bonnes pratiques avant de déposer</h2>\n                                        <ul>\n                                            <li>Utilisez un compte démo avant de trader avec de l’argent réel.</li>\n                                            <li>Commencez petit — ne déposez que ce que vous pouvez vous permettre de perdre.</li>\n                                            <li>Vérifiez toutes les règles de retrait et de vérification.</li>\n                                            <li>Consultez toujours les avertissements mis à jour de la SECP.</li>\n                                        </ul>\n                                    </section>\n\n                                    <section>\n                                        <h2>Conclusion</h2>\n                                        <p>En résumé, le <a href=\"/go/quotex\"><strong>dépôt minimum Quotex au Pakistan</strong></a> est officiellement de <strong>10 $ US</strong>, soit environ <strong>3 000–5 000 PKR</strong>. Bien que le coût d’entrée soit faible, les traders doivent faire preuve de prudence car Quotex opère <strong>sans réglementation de la SECP</strong> au Pakistan. Effectuez toujours vos propres recherches et comprenez les risques avant de déposer des fonds.</p>\n\n                                        <p><em>Avertissement : Cet article est fourni à des fins informatives et éducatives uniquement et ne constitue pas un conseil financier.</em></p>\n                                    </section>\n\n                                    <section>\n                                        <h2>FAQ – Dépôt minimum Quotex Pakistan</h2>\n                                        <h3>Q1 : Puis-je déposer moins de 10 $ sur Quotex ?</h3>\n                                        <p>Non, 10 $ est le dépôt minimum officiel requis.</p>\n\n                                        <h3>Q2 : Le montant du dépôt est-il différent en PKR ?</h3>\n                                        <p>Oui, selon la méthode de paiement et le taux de change, il peut varier entre 2 800 et 8 000 PKR.</p>\n\n                                        <h3>Q3 : Y a-t-il des frais de dépôt ?</h3>\n                                        <p>Quotex ne facture pas de frais internes, mais votre prestataire de paiement peut appliquer des frais de conversion ou de traitement.</p>\n\n                                        <h3>Q4 : Quotex est-il légal au Pakistan ?</h3>\n                                        <p>Non, il n’est pas enregistré auprès de la SECP et opère comme une plateforme offshore sans supervision réglementaire locale.</p>\n                                    </section>\n                                    <br>\n                                </div>"
+    },
+    {
+      "slug": "quotex-otc-1-minute-sureshot-strategy-2026",
+      "title": "Dépôt minimum Quotex au Pakistan (Guide 2026)",
+      "img": "/static/site/img/blog/quotex-1-minute-sureshot-strategy-2026.jpg",
+      "meta": {
+        "description": "Une stratégie de trading OTC à 1 minute à haute probabilité pour Quotex utilisant les zones de support/résistance, les rejets de mèches, EMA10, EMA50 et les confirmations RSI. Comprend règles complètes, filtres, conditions d'entrée et une checklist imprimable.",
+        "keywords": "stratégie Quotex, trading OTC 1 minute, quotex pakistan",
+        "datePublished": "2025-11-19",
+        "faqs": [
+          {
+            "q": "Quel est le dépôt minimum sur Quotex au Pakistan ?",
+            "a": "Le dépôt minimum sur Quotex au Pakistan est de 10 $, ce qui correspond environ à 3 000–5 000 PKR selon les taux de change et les frais liés au mode de paiement."
+          },
+          {
+            "q": "Puis-je déposer moins que le montant minimum sur Quotex ?",
+            "a": "Non, vous devez déposer au moins 10 $ pour approvisionner votre compte de trading Quotex ; les dépôts inférieurs à ce montant ne sont pas acceptés."
+          },
+          {
+            "q": "Quotex facture-t-il des frais pour les dépôts ?",
+            "a": "Quotex ne prélève pas de frais sur les dépôts, mais votre fournisseur de paiement (banque, portefeuille électronique ou plateforme crypto) peut appliquer des frais de conversion ou de transaction."
+          },
+          {
+            "q": "Quels modes de paiement sont disponibles pour déposer au Pakistan ?",
+            "a": "Les traders pakistanais peuvent utiliser des méthodes telles que JazzCash, Easypaisa, virements bancaires, cartes de crédit/débit et cryptomonnaies comme USDT (TRC20)."
+          },
+          {
+            "q": "Le montant minimum est-il le même pour tous les modes de paiement ?",
+            "a": "Oui, le dépôt minimum de 10 $ s'applique généralement à tous les modes de paiement, bien que l'équivalent en PKR puisse varier selon les taux de change et les frais."
+          },
+          {
+            "q": "Puis-je commencer à trader immédiatement après le dépôt ?",
+            "a": "Oui, une fois que votre dépôt est crédité sur votre compte Quotex, vous pouvez commencer à trader immédiatement, même si votre compte n'est pas encore entièrement vérifié."
+          },
+          {
+            "q": "Le dépôt minimum change-t-il selon la devise ?",
+            "a": "Quotex fixe le dépôt minimum en USD, donc si vous financez en d'autres devises comme PKR ou crypto, le montant requis sera basé sur le taux de change actuel."
+          },
+          {
+            "q": "Quotex est-il légal et sûr pour déposer des fonds au Pakistan ?",
+            "a": "Quotex fonctionne comme une plateforme de trading offshore et n'est pas régulé par la SECP, donc bien que l'accès et la sécurité de la plateforme soient généralement corrects, le risque financier est élevé et les traders doivent faire preuve de prudence."
+          }
+        ]
+      },
+      "publishedAt": "Nov 19 2025",
+      "pubBy": "QXBroker Pakistan",
+      "likes": "43",
+      "readTime": "3 min de lecture",
+      "section_1": "<h1>Stratégie OTC 1 Minute Sureshot de Quotex 2026</h1>\n<p><strong>Avertissement rapide :</strong> <br>Aucune précision de 100 % ou 90 % n'existe sur un marché financier, en particulier OTC, car les graphiques OTC sont générés par le courtier et se comportent différemment des graphiques du marché réel. Ce que je peux fournir est une configuration testée statistiquement, que de nombreux traders utilisent pour atteindre une précision de 70 à 85 % lorsqu'ils suivent les règles strictes définies.</p>",
+      "signal": "REJOIGNEZ LE CANAL <span class=\"premium\">PREMIUM VIP SIGNALS</span> GRATUITEMENT AUJOURD'HUI",
+      "section_2": "<div>\n  <div class=\"container\">\n    <div class=\"card\">\n      <h1>Stratégie OTC 1 Minute “Zone de Reversal + Pression de Volume” — Quotex</h1>\n      <p class=\"small\">Guide compact et imprimable mettant en œuvre la configuration OTC 1 minute professionnelle. <strong>Important :</strong> Il s'agit d'une stratégie de trading actionnable mais non garantie. Lisez la clause de non-responsabilité et entraînez-vous d'abord sur un compte démo.</p>\n      <div style=\"margin-top:12px\">\n        <span class=\"badge\">Échéance : 1 minute</span>\n        <span class=\"badge\">Instruments : Quotex OTC</span>\n        <span class=\"badge\">Indicateurs : EMA10, EMA50, RSI(14)</span>\n      </div>\n    </div>\n\n    <div class=\"grid\">\n      <div class=\"card\">\n        <h2>Avertissement rapide</h2>\n        <p class=\"muted\">Aucune stratégie ne peut garantir une précision de 90 à 100 %. Les marchés OTC sont construits par le courtier — ils montrent souvent des modèles algorithmiques et des faux breakouts. Cette stratégie filtre le bruit et cible les renversements à forte probabilité. Backtestez et utilisez un compte démo, et appliquez une gestion des risques appropriée.</p>\n\n        <h2>Concept (Pourquoi ça fonctionne)</h2>\n        <ul>\n          <li>Les graphiques OTC répètent des patterns de faux breakouts et rejets de mèches.</li>\n          <li>Nous tradons les rejets algorithmiques dans des zones de support/résistance bien définies.</li>\n          <li>Le RSI confirme l'épuisement, les EMA donnent la tendance.</li>\n        </ul>\n\n        <h2>Indicateurs (Simples)</h2>\n        <ul>\n          <li><strong>EMA 10</strong> — guide rapide de tendance</li>\n          <li><strong>EMA 50</strong> — bias du marché</li>\n          <li><strong>RSI (14)</strong> — surachat/survente (30/70)</li>\n        </ul>\n\n        <h2>Règles étape par étape</h2>\n        <ol class=\"small\">\n          <li>Marquez les zones S/R fortes avec 3+ touches (préférence aux mèches).</li>\n          <li>Attendez que le prix revisite la zone marquée. Ne pas entrer immédiatement.</li>\n          <li>Confirmez avec une bougie de rejet longue qui se ferme à l'intérieur de l'EMA10.</li>\n          <li>RSI doit être proche de 30 pour CALL et proche/au-dessus de 70 pour PUT.</li>\n          <li>Assurez-vous que la mèche de rejet est plus longue que le corps et qu'aucune bougie de forte impulsion n'est présente.</li>\n          <li>Entrez à l'ouverture de la prochaine bougie de 1 minute ; expiration = 1 minute.</li>\n        </ol>\n\n        <h2>Quand ne pas trader</h2>\n        <ul>\n          <li>Pendant des mouvements de tendance forts sans mèches claires.</li>\n          <li>Lorsque les corps de bougie sont très grands (haute impulsion).</li>\n          <li>Pics d'actualité / sessions très volatiles.</li>\n          <li>Consolidation avec plusieurs petites bougies à l'intérieur d'un range.</li>\n        </ul>\n      </div>\n      <p class=\"small\">Utilisez un pourcentage fixe de risque par trade et un plan de mise discipliné.</p>\n      <table>\n        <thead>\n          <tr><th>Capital</th><th>Risque par trade</th><th>Mise suggérée</th></tr>\n        </thead>\n        <tbody>\n          <tr><td>100 unités</td><td>2%</td><td>2 unités</td></tr>\n          <tr><td>500 unités</td><td>1,5%</td><td>7,5 unités</td></tr>\n          <tr><td>1000 unités</td><td>1%</td><td>10 unités</td></tr>\n        </tbody>\n      </table>\n\n      <div style=\"margin-top:10px;text-align:center\">\n        <button class=\"btn\" onclick=\"window.print()\">Imprimer le guide</button>\n      </div>\n    </div>\n\n    <div class=\"card\">\n      <h2>Modèles d'entrée (Copier & Coller)</h2>\n      <p class=\"small\">Utilisez ces modèles courts pour rester objectif lors de la documentation des trades.</p>\n      <pre>\nMODÈLE DE TRADE\nHeure : ______\nInstrument : OTC ______\nZone : Support / Résistance (décrire)\nConfirmation : Rejet de mèche + clôture de bougie à l'intérieur de EMA10\nRSI : ______\nEntrée : Ouverture de la prochaine bougie de 1 min\nExpiration : 1 min\nMise : ______\nRésultat : Gain/Perte\nNotes : ______\n</pre>\n\n      <h2>Exemple (CALL)</h2>\n      <div class=\"quote small\">\nLe prix revisite la zone de support marquée (3 touches). Une bougie 1 min fait une longue mèche inférieure et se ferme à l'intérieur de EMA10. RSI est tombé à 28. Entrée CALL à l'ouverture de la prochaine bougie, expiration 1 minute.\n</div>\n\n      <h2 style=\"margin-top:12px\">Précision & attentes réalistes</h2>\n      <p class=\"small\">Avec des filtres d'entrée disciplinés et une bonne gestion de l'argent, de nombreux traders peuvent atteindre environ 70–85 % de taux de réussite dans des conditions OTC favorables. Attendez-vous à des drawdowns ; ne supposez jamais que 90 % ou plus est garanti.</p>\n\n      <h2 style=\"margin-top:12px\">Conseils rapides & anti-modèles</h2>\n      <ul>\n        <li>Astuce : marquez S/R sur plusieurs timeframes (1m, 5m) pour éviter les zones fausses.</li>\n        <li>Anti-modèle : ne tradez pas les retests immédiats après de grosses bougies qui traversent les zones avec des corps longs.</li>\n      </ul>\n    </div>\n\n    <div class=\"card\">\n      <h2>Cheat Sheet — Une page</h2>\n      <pre>\n1) Marquer la zone (3+ touches)\n2) Attendre que le prix touche de nouveau la zone\n3) Rechercher un rejet de mèche long (Mèche > Corps)\n4) RSI : <=30 pour CALL, >=70 pour PUT\n5) EMA10 doit contenir le mouvement (clôture à l'intérieur)\n6) Entrée à l'ouverture de la bougie suivante, expiration = 1 minute\n7) Utiliser un pourcentage fixe de mise, documenter le trade\n</pre>\n\n      <h2>Recommandations finales</h2>\n      <p class=\"small\">Commencez sur un compte démo, enregistrez plus de 100 trades, calculez le taux de réussite et l'espérance. Ajustez la taille des mises pour garder les drawdowns tolérables. Si vous le souhaitez, je peux produire un PDF téléchargeable ou une checklist imprimable en format A4 paysage — à vous de choisir.</p>\n    </div>\n  </div>\n</div>"
+    }
+  ]
+}

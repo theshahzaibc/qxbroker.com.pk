@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="{{data.index.lang}}" >
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>{{data.market.title}}</title>
+            <link
+            rel="canonical"
+            href="https://quotexbroker.com.pk/quotex-market/"
+        />
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/profile/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/static/profile/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/static/profile/favicons/favicon-16x16.png">
+    <link rel="shortcut icon" href="/static/profile/favicons/favicon.ico">
+    <link rel="mask-icon" href="/static/profile/favicons/safari-pinned-tab.svg" color="#a0002a">
+    <link rel="manifest" href="/static/profile/favicons/site.webmanifest">
+    <meta name="description" content="{{data.market.description}}">
+    <meta name="msapplication-TileColor" content="#a0002a">
+    <meta name="msapplication-config" content="/static/profile/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="interkassa-verification" content="52ae35204ccc1b97dfc591cb53ca5d3a" />
+    <link rel="shortcut icon" href="/static/profile/images/favicon.png">
+
+    <link rel="stylesheet" href="/static/site/css/main.min.css?8">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PV4T83K074"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-PV4T83K074');
+    </script>
+        <script>
+        window.onload = function() {
+            var menu_bar = "";
+            var language = ["ur", "fa", "ar"];
+            if (language.includes("{{data.index.lang}}")){
+                document.getElementById('countriesMenu').setAttribute('class', 'countries__menu right');
+            }
+        };
+    </script>
+</head>
+<body class="page-index">
+<bdi>
+<!-- prettier-ignore -->
+<div>
+    <div  class="main__platform-content">
+        <header class="header" id="top">
+            <div class="header__menu">
+                <a class="header__logo" href="/home/quotex"><i class="quotex-logo"></i></a>
+
+                <nav class="header__links">
+                    <ul class="header__list">
+                        {% for item in data.index.header.header_links %}
+                            <li class="header__list--item">
+                                <a href="{{item.href}}">{{item.text}}</a>
+                            </li>
+                        {% endfor %}
+                    </ul>
+                </nav>
+
+                <div class="header__buttons">
+                    {% for item in data.index.header.buttons %}
+                    <a href="{{item.href}}" class="{{item.class}}" >{{item.text}}</a>
+                    {% endfor %}
+                </div>
+
+                <a class="header__language language ">
+                    <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                              d="M2.36666 8.20622C2.66248 5.57837 4.49411 3.41541 6.94277 2.63608C6.0345 4.6496 5.51928 6.42527 5.42018 8.20622H2.36666ZM6.92284 8.20622C7.03549 6.44654 7.61926 4.61824 8.74705 2.32818C8.81644 2.32603 8.88611 2.32495 8.95603 2.32495C8.98541 2.32495 9.01475 2.32514 9.04405 2.32552C10.1727 4.61682 10.7569 6.44586 10.8696 8.20622H6.92284ZM10.8525 9.70622H6.93991C7.08884 11.4396 7.68449 13.276 8.75925 15.5847C8.82461 15.5866 8.89021 15.5876 8.95603 15.5876C8.98139 15.5876 9.00672 15.5875 9.03201 15.5872C10.1075 13.2773 10.7035 11.4402 10.8525 9.70622ZM10.7933 15.3298C11.6865 13.2752 12.2242 11.4792 12.3573 9.70622H15.5454C15.2426 12.3967 13.3299 14.5999 10.7933 15.3298ZM12.3722 8.20622C12.2724 6.41274 11.7506 4.62462 10.8304 2.59356C13.3485 3.33417 15.244 5.52892 15.5454 8.20622H12.3722ZM2.36664 9.70622H5.43511C5.56728 11.4674 6.09869 13.2512 6.98125 15.2886C4.51327 14.5197 2.66398 12.3479 2.36664 9.70622ZM8.95603 0.824951C4.46523 0.824951 0.824707 4.46547 0.824707 8.95628C0.824707 13.4471 4.46523 17.0876 8.95603 17.0876C13.4468 17.0876 17.0874 13.4471 17.0874 8.95628C17.0874 4.46547 13.4468 0.824951 8.95603 0.824951Z"></path>
+                    </svg>
+                    <div class="header__language-text" bis_skin_checked="1">{{data.index.lang}}</div>
+                </a>
+                <div id="countriesMenu" class="countries__menu " bis_skin_checked="1">
+                    <a href="/set-language/ar/">العربية</a>
+                    <a href="/set-language/en/">English</a>
+                    <a href="/set-language/es/">Español</a>
+                    <a href="/set-language/de/">German</a>
+                    <a href="/set-language/fa/">فارسی</a>
+                    <a href="/set-language/fr/">Français</a>
+                    <a href="/set-language/hi/">हिन्दी</a>
+                    <a href="/set-language/ur/">اردو</a>
+                </div>
+
+                <button id="mobile-trigger" class="header__mobile-button">
+                    <div id="nav-icon">
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+
+                <div class="header__mobile-container">
+                    <div class="header__mobile-block">
+                        {% for item in data.index.header.header_links %}
+                        <div class="header__mobile-container__nav">
+                           <a href="{{item.href}}">{{item.text}}</a>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div class="main__platform-video__intro">
+            <div class="main__platform-video">
+                <video class="main__platform-video__media" src="/static/site/img/main_bg.mp4" autoplay playsinline muted loop></video>
+            </div>
+        </div>
+        <div class="main__platform">
+            <div class="main__platform-content">
+                <h1 class="main__platform-title">{{data.market.main_platform_title}}</h1>
+                <div class="main__platform-subtitle">{{data.market.main_platform_subtitle}}</div>
+
+                <div class="main__platform-buttons">
+                    <a class="main__platform-button" href="/go/quotex/">{{data.market.main_platform_button}}</a>
+                    <div class="main__platform-help">* {{data.market.main_platform_help}}</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="main__platform-interface">
+        <img class="main__platform-interface-decktop" src="/static/site/img/main-platform.png" alt="main-platform"/>
+        <img class="main__platform-interface-mobile" src="/static/site/img/main-platform-mobile.png" alt="main-platform-mobile" />
+        <video src="/static/site/img/platform-demo.webm" autoplay muted loop></video>
+    </div>
+</div>
+
+<div class="main">
+    <div class="main__features">
+        <div class="main__features-title">{{data.market.main_features_title}}</div>
+        <div class="main__features-subtitle">{{data.market.main_features_subtitle}}</div>
+
+        <div class="main__features-items">
+            {% for item in data.market.main_features_items %}
+            <div class="main__features-item">
+                <i class="icon {{item.icon}}"></i>
+                <div class="main__features-item__title">{{item.title}}</div>
+                <div>{{item.description}}</div>
+                <a href="/go/quotex/fast/">{{item.link_text}}
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.61073 2.87197L8.17387 3.29219C8.03653 3.42413 7.96054 3.6005 7.96054 3.78824C7.96054 3.97618 8.03653 4.16851 8.17387 4.30045L10.9808 7.01733L2.06298 7.01733C1.66081 7.01733 1.33333 7.29978 1.33333 7.68662L1.33333 8.28123C1.33333 8.66797 1.66081 9.02186 2.06298 9.02186H11.0126L8.17387 11.7333C8.03653 11.8655 7.96054 12.0317 7.96054 12.2197C7.96054 12.4074 8.03653 12.5789 8.17387 12.7109L8.61073 13.1288C8.89506 13.4023 9.35761 13.4012 9.64195 13.1277L14.4538 8.49744C14.5908 8.36561 14.6667 8.18872 14.6667 7.99941V7.99743C14.6667 7.80959 14.5908 7.63312 14.4538 7.50128L9.64206 2.87197C9.35783 2.59829 8.89506 2.59829 8.61073 2.87197Z" />
+                    </svg>
+                </a>
+            </div>
+            {% endfor %}
+
+        </div>
+
+        <div class="main__features-demo">
+            <div class="main__features-demo__block">
+            <img src="/static/site/img/demo.png" alt="demo"/>
+                <div>
+                    {% for par in data.market.demo_main.text_items %}
+                    <p>{{par}}</p>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <div class="main__features-demo__buttons">
+                {% for text in data.market.demo_main.links %}
+                <a href="/go/quotex/fast/" class="main__features-demo__button-register">{{text}}</a>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    <div class="main__capital-container">
+        <div class="main__capital">
+            <div>
+                <div class="main__capital-title">{{data.market.main_capital.title}}</div>
+                <div class="main__capital-subtitle">{{data.market.main_capital.subtitle}}</div>
+
+                <div class="main__capital-buttons">
+                    <a href="/go/quotex/fast/" class="main__capital-button">{{data.market.main_capital.link_text}}</a>
+
+                    <div class="main__capital-demo">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                          <path d="M8.97081 1.44455C9.27637 1.11452 9.27637 0.590956 8.97081 0.260926C8.64403 -0.0920145 8.10001 -0.0850199 7.79051 0.270467L3.02916 5.41299C2.88019 5.57389 2.79998 5.79045 2.79998 6.00481C2.79998 6.2264 2.87901 6.43445 3.02916 6.59662L7.79051 11.7391C8.11254 12.087 8.64878 12.087 8.97081 11.7391C9.27637 11.4091 9.27637 10.8856 8.97081 10.5555L4.74885 5.99557L8.97081 1.44455Z" fill="black" fill-opacity="0.5"/>
+                        </svg>
+                        <div>{{data.market.main_capital.text}}</div>
+                    </div>
+                </div>
+
+                <i class="icon icon__chart">
+                    <div class="main__capital-dot"></div>
+                </i>
+            </div>
+
+            <div class="main__capital-money">
+                <img src="/static/site/img/capital-money.png" alt="capital-money"/>
+            </div>
+
+            <div class="main__capital-items">
+                {% for item in data.market.main_capital_items %}
+                <div class="main__capital-item">
+                    <div class="main__capital-item__icon">
+                        {{item.svg|safe}}
+                    </div>
+                    <div>{{item.text}}</div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    <div class="main__reviews">
+        <svg class="main__reviews-icon" xmlns="http://www.w3.org/2000/svg">
+            <symbol id="star" viewBox="0 0 22 20">
+                <path d="M10.1033 0.816987C10.4701 0.0737414 11.5299 0.0737401 11.8967 0.816986L14.294 5.67446C14.4397 5.9696 14.7213 6.17417 15.047 6.2215L20.4075 7.00043C21.2277 7.11961 21.5552 8.12759 20.9617 8.70612L17.0828 12.4871C16.8471 12.7169 16.7396 13.0479 16.7952 13.3723L17.7109 18.7111C17.851 19.528 16.9936 20.151 16.26 19.7653L11.4653 17.2446C11.174 17.0915 10.826 17.0915 10.5347 17.2446L5.74005 19.7653C5.00642 20.151 4.14899 19.528 4.2891 18.7111L5.20479 13.3723C5.26043 13.0479 5.15288 12.7169 4.91719 12.4871L1.03827 8.70612C0.444756 8.12759 0.772265 7.11961 1.59249 7.00043L6.95302 6.2215C7.27873 6.17417 7.5603 5.9696 7.70596 5.67446L10.1033 0.816987Z" fill="#0FAF59"/>
+            </symbol>
+            <symbol id="star-grey" viewBox="0 0 22 20">
+                <path d="M10.1033 0.816987C10.4701 0.0737414 11.5299 0.0737401 11.8967 0.816986L14.294 5.67446C14.4397 5.9696 14.7213 6.17417 15.047 6.2215L20.4075 7.00043C21.2277 7.11961 21.5552 8.12759 20.9617 8.70612L17.0828 12.4871C16.8471 12.7169 16.7396 13.0479 16.7952 13.3723L17.7109 18.7111C17.851 19.528 16.9936 20.151 16.26 19.7653L11.4653 17.2446C11.174 17.0915 10.826 17.0915 10.5347 17.2446L5.74005 19.7653C5.00642 20.151 4.14899 19.528 4.2891 18.7111L5.20479 13.3723C5.26043 13.0479 5.15288 12.7169 4.91719 12.4871L1.03827 8.70612C0.444756 8.12759 0.772265 7.11961 1.59249 7.00043L6.95302 6.2215C7.27873 6.17417 7.5603 5.9696 7.70596 5.67446L10.1033 0.816987Z" fill="white" fill-opacity="0.2"/>
+            </symbol>
+
+            <symbol id="arrow-right" viewBox="0 0 16 16">
+              <path d="M8.61 2.872L8.174 3.292a.67.67 0 0 0-.213.496c0 .188.076.38.213.512l2.807 2.717H2.063c-.402 0-.73.282-.73.669v.595c0 .386.328.74.73.74h8.95L8.174 11.733a.67.67 0 0 0-.213.487c0 .187.076.373.213.505l.437.418c.284.273.747.272 1.031-.002l4.812-4.63a.67.67 0 0 0 .213-.502v-.002a.67.67 0 0 0-.213-.502L9.642 2.872c-.284-.274-.747-.274-1.031 0z" fill="#026FD3"/>
+            </symbol>
+        </svg>
+
+        <div class="main__reviews-title">{{data.index.reviews.title}}</div>
+        <div class="main__reviews-subtitle">{{data.index.reviews.subtitle}}</div>
+
+                    <div class="main__reviews-items">
+                        {% for item in data.index.reviews.lists %}
+                        <div class="main__reviews-item">
+                            <div class="main__reviews-item__user">{{item.name}}</div>
+                            <div>
+                                <span class="main__reviews-item__value">{{item.date}}</span>
+                            </div>
+                            <div>
+                                <span class="main__reviews-item__label">{{item.label}}:</span>
+                                <span class="main__reviews-item__value">$4512</span>
+                            </div>
+                            <div class="main__reviews-item__rating">
+                                <svg>
+                                    <use xlink:href="#star"/>
+                                </svg>
+                                <svg>
+                                    <use xlink:href="#star"/>
+                                </svg>
+                                <svg>
+                                    <use xlink:href="#star"/>
+                                </svg>
+                                <svg>
+                                    <use xlink:href="#star"/>
+                                </svg>
+                                <svg>
+                                    <use xlink:href="#star"/>
+                                </svg>
+                            </div>
+
+                            <span class="main__reviews-item__text">{{item.text}}</span>
+
+                            <a href="https://quotexbroker.com.pk/en/reviews/494/" class="main__reviews-item__button">
+                                {{item.button_text}}
+                                <svg>
+                                    <use href="#arrow-right"/>
+                                </svg>
+                            </a>
+                        </div>
+                        {% endfor %}
+                     </div>
+
+        <a href="https://quotexbroker.com.pk/en/reviews/" class="main__reviews-button">
+            {{data.index.reviews.button_text}}           <div class="main__reviews-button__arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M6.45805 2.15395L6.13041 2.46911C6.0274 2.56806 5.97041 2.70034 5.97041 2.84115C5.97041 2.98211 6.0274 3.12635 6.13041 3.22531L8.23561 5.26297H1.54724C1.24561 5.26297 1 5.4748 1 5.76494V6.21089C1 6.50095 1.24561 6.76636 1.54724 6.76636H8.25943L6.13041 8.79996C6.0274 8.89907 5.97041 9.02376 5.97041 9.16472C5.97041 9.30552 6.0274 9.43412 6.13041 9.53316L6.45805 9.8466C6.6713 10.0517 7.01821 10.0508 7.23146 9.84574L10.8403 6.37305C10.9431 6.27418 11 6.14151 11 5.99953V5.99804C11 5.85716 10.9431 5.72481 10.8403 5.62593L7.23154 2.15395C7.01837 1.94868 6.6713 1.94868 6.45805 2.15395Z" fill="white"/>
+                </svg>
+            </div>
+        </a>
+
+    </div>
+
+    <div class="main__appendix">
+        <div class="main__appendix-mobile">
+            <img src="/static/site/img/appendix-mobile.png" alt="appendix-mobile"/>
+        </div>
+
+        <img class="main__appendix-bg" src="/static/site/img/appendix-bg.png" alt="appendix-bg" />
+
+        <div class="main__appendix-block">
+            <h2 class="main__appendix-title">{{data.market.main_appendix.title}} </h2>
+            <p class="main__appendix-subtitle">{{data.market.main_appendix.subtitle}} </p>
+
+            <div class="main__appendix-buttons">
+                <a href="/go/quotex/app">
+                    <i class="icon icon__appendix-playmarket"></i>
+                </a>
+
+                <div>
+                    <i class="icon icon__appendix-appstore"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="main__questions" dir="auto">
+        <p dir="auto" class="main__questions-title">{{data.market.questions.title}} </p>
+
+        <p dir="auto" class="main__questions-subtitle">{{data.market.questions.subtitle}} </p>
+
+        <div class="main__questions-items">
+            <ul>
+                {% for item in data.market.questions.queries %}
+                <li class="main__questions__accordion-block ">
+                    <input class="main__questions__accordion-checkbox" type="checkbox" id="faq-{{loop.index}}"></input>
+                    <label for="faq-{{loop.index}}" class="main__questions__accordion-label">
+                        <div class="main__questions__accordion__question">{{item.q}}</div>
+
+                        <svg class="main__questions__accordion-label__plus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M6.46154 0H9.53846V6.46154H16V9.53846H9.53846V16H6.46154V9.53846H0V6.46154H6.46154V0Z" fill="#026FD3"/>
+                        </svg>
+                        <svg class="main__questions__accordion-label__minus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M16 6.46143V9.53835H0V6.46143H16Z" fill="#026FD3"/>
+                        </svg>
+                    </label>
+                    <div class="main__questions__accordion-text">{{item.a}}</div>
+                </li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <div class="main__questions__section" >
+            <div class="main__questions__section-text">
+                <div>{{data.market.question_2.title}}</div>
+                <div>{{data.market.question_2.text}}
+                    {% for s in data.market.question_2.links %}
+                        {% if not "or" in s %}
+                            <a href="/go/quotex/">{{s}}</a>
+                        {% else %}
+                            {{s}}
+                        {% endif %}
+                    {% endfor %}
+                </div>
+            </div>
+
+            <img src="/static/site/img/about-us-questions.png" alt="about-us-questions"/>
+        </div>
+    </div>
+</div><!-- prettier-ignore -->
+<footer class="footer"  dir="auto">
+    <div class="footer__block">
+        <a class="footer__logo" href="#">
+            <img src="/static/site/img/quotex_logo-white.svg" alt="quotex"/>
+        </a>
+
+        <div class="footer__links">
+            {% for items in data.index.footer.links %}
+            <nav>
+                <ul>
+                    {% for li_item in items %}
+                    <li>
+                        <a class="footer__links-section " style="{% if loop.index > 1 %} color:#8d94ab; margin: 18px 0 0 0;font-weight: 400; {% endif %}" href="{{li_item.href}}" class="-title" target="_blank">
+                            {{li_item.text}}
+                            {% if loop.index == 1 %}
+                            <svg width="18" height="18" viewBox="0 0 18 18"  xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.52432 5.20379C6.26968 4.92877 6.26968 4.49246 6.52432 4.21744C6.79664 3.92332 7.24999 3.92915 7.5079 4.22539L11.4757 8.51083C11.5998 8.64491 11.6667 8.82538 11.6667 9.00401C11.6667 9.18867 11.6008 9.36204 11.4757 9.49718L7.5079 13.7826C7.23955 14.0725 6.79268 14.0725 6.52432 13.7826C6.26968 13.5076 6.26968 13.0713 6.52432 12.7963L10.0426 8.99631L6.52432 5.20379Z" />
+                            </svg>
+                            {% endif %}
+                        </a>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </nav>
+            {% endfor %}
+        </div>
+
+        <div>
+            <div class="footer__social-title">{{data.index.footer.social.title}}</div>
+
+            <a class="footer__playmarket" href="/go/quotex/app">
+                <img src="/static/site/img/playmarket.svg" alt="playmarket"/>
+            </a>
+
+            <div class="footer__social-title">{{data.index.footer.social.follow}}</div>
+
+            <a class="footer__social-item" href="/go/quotex/" target="_blank">
+                <i class="icon icon__facebook"></i>
+                <div>10K+</div>
+            </a>
+
+            <a class="footer__social-item" href="/go/quotex/" target="_blank">
+                <i class="icon icon__instagram"></i>
+                <div>76K+</div>
+            </a>
+
+            <a class="footer__social-item" href="/go/quotex/" target="_blank">
+                <i class="icon icon__telegram"></i>
+                <div>90K+</div>
+            </a>
+        </div>
+    </div>
+
+    <div class="footer__container">
+        <nav>
+            <ul>
+                <li><p class="footer__section-title">{{data.index.footer.nav.title}}</p></li>
+                {% for t in data.index.footer.nav.text %}
+                <li>
+                    <a class="footer__links-item" href="/go/quotex/" target="_blank">{{t}}</a>
+                </li>
+                {% endfor %}
+            </ul>
+        </nav>
+
+        <div class="footer__text">
+            {% for t in data.index.footer.texts %}
+            <p>{{t}}</p> <br/>
+            {% endfor %}
+
+        </div>
+    </div>
+</footer>
+<script src="/static/site/js/main.min.js?7"></script>
+</bdi>
+</body>
+</html>
